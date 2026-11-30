@@ -23,7 +23,7 @@
            href="assets/images/icone.png">
 </head>
 
-<body class="home-page">
+<body class="home-page tema-marrom">
 
     <!-- BARRA SUPERIOR -->
 <div class="top-bar" id="top-bar">
@@ -56,7 +56,7 @@
         <div class="container header-container">
 
             <a href="#inicio" class="logo">
-                <img src="assets/images/logo.jpeg"
+                <img src="assets/images/logo.png"
                      alt="Costa Matos Advogados">
             </a>
 
@@ -966,151 +966,120 @@
 
         </div>
 
-
         <div class="videos-grid">
 
-            <!-- VÍDEO PRINCIPAL -->
+            <!-- YOUTUBE - VÍDEO PRINCIPAL -->
             <article class="video-main">
 
-                <div class="video-frame">
+                <div class="video-frame" id="youtube-frame">
 
-                    <iframe
-                        src="https://www.youtube.com/embed/VIDEO_ID"
-                        title="Vídeo Costa Matos Advogados"
-                        allow="accelerometer; autoplay; clipboard-write;
-                        encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen>
-                    </iframe>
+                    <a href="https://www.youtube.com/@CostaematosAdvocacia"
+                       class="youtube-placeholder"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <img
+                            src="assets/images/escritorio.jpeg"
+                            alt="Costa Matos Advogados"
+                            loading="lazy"
+                            decoding="async">
+
+                        <div class="youtube-overlay">
+
+                            <i class="fa-brands fa-youtube"></i>
+
+                            <span>EM BREVE</span>
+
+                            <strong>
+                                Conheça nosso canal
+                            </strong>
+
+                        </div>
+
+                    </a>
 
                 </div>
 
                 <div class="video-main-info">
 
-                    <span>DESTAQUE</span>
+                    <span>YOUTUBE | CANAL OFICIAL</span>
 
                     <h3>
                         Conteúdo jurídico em destaque
                     </h3>
 
                     <p>
-                        Informação jurídica apresentada de maneira
-                        simples, objetiva e responsável.
+                        Em breve, novos vídeos sobre direitos,
+                        orientações jurídicas e temas relevantes
+                        para o seu dia a dia.
                     </p>
+
+                    <a href="https://www.youtube.com/@CostaematosAdvocacia"
+                       class="video-channel-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Acessar nosso canal
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
 
                 </div>
 
             </article>
 
-
-            <!-- VÍDEOS LATERAIS -->
+            <!-- INSTAGRAM -->
             <div class="video-list">
 
+                <div class="reels-header">
 
-                <article class="video-item">
+                    <span>
+                        <i class="fa-brands fa-instagram"></i>
+                        Instagram
+                    </span>
 
-                    <div class="video-thumbnail">
+                    <div class="reels-controls">
 
-                        <img
-                            src="assets/images/escritorio.jpeg"
-                            alt="Conteúdo jurídico" loading="lazy" decoding="async">
+                        <button
+                            type="button"
+                            id="reels-prev"
+                            aria-label="Reel anterior">
 
-                        <div class="video-play">
-                            <i class="fa-solid fa-play"></i>
-                        </div>
+                            <i class="fa-solid fa-chevron-up"></i>
 
-                    </div>
+                        </button>
 
-                    <div class="video-info">
+                        <button
+                            type="button"
+                            id="reels-pause"
+                            aria-label="Pausar rotação">
 
-                        <span>
-                            DIREITO
-                        </span>
+                            <i class="fa-solid fa-pause"></i>
 
-                        <h3>
-                            Título do conteúdo jurídico
-                        </h3>
+                        </button>
 
-                        <a href="#">
-                            Assistir vídeo
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
+                        <button
+                            type="button"
+                            id="reels-next"
+                            aria-label="Próximo Reel">
 
-                    </div>
+                            <i class="fa-solid fa-chevron-down"></i>
 
-                </article>
-
-
-                <article class="video-item">
-
-                    <div class="video-thumbnail">
-
-                        <img
-                            src="assets/images/advogado.jpeg"
-                            alt="Conteúdo jurídico" loading="lazy" decoding="async">
-
-                        <div class="video-play">
-                            <i class="fa-solid fa-play"></i>
-                        </div>
+                        </button>
 
                     </div>
 
-                    <div class="video-info">
+                </div>
 
-                        <span>
-                            INFORMAÇÃO
-                        </span>
+                <!-- CARDS GERADOS PELO JAVASCRIPT -->
+                <div class="reels-track" id="reels-track"></div>
 
-                        <h3>
-                            Tire suas dúvidas com nossos advogados
-                        </h3>
-
-                        <a href="#">
-                            Assistir vídeo
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <article class="video-item">
-
-                    <div class="video-thumbnail">
-
-                        <img
-                            src="assets/images/advogada.jpeg"
-                            alt="Conteúdo jurídico" loading="lazy" decoding="async">
-
-                        <div class="video-play">
-                            <i class="fa-solid fa-play"></i>
-                        </div>
-
-                    </div>
-
-                    <div class="video-info">
-
-                        <span>
-                            COSTA MATOS
-                        </span>
-
-                        <h3>
-                            Conheça mais sobre nossa atuação
-                        </h3>
-
-                        <a href="#">
-                            Assistir vídeo
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </article>
+                <!-- INDICADORES -->
+                <div class="reels-dots" id="reels-dots"></div>
 
             </div>
 
         </div>
-
 
         <div class="videos-bottom">
 
@@ -1118,10 +1087,29 @@
                 Acompanhe mais conteúdos nas nossas redes sociais.
             </span>
 
-            <a href="#">
-                Ver todos os vídeos
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
+            <div class="videos-social-links">
+
+                <a href="https://www.instagram.com/costamatosadvogados/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <a href="https://www.youtube.com/@CostaematosAdvocacia"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-youtube"></i>
+                    YouTube
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
 
         </div>
 
@@ -1129,7 +1117,8 @@
 
 </section>
 
-<!-- BLOG -->
+
+<!-- BLOG - NOTÍCIAS JURÍDICAS -->
 <section class="blog" id="blog">
 
     <div class="container">
@@ -1138,7 +1127,7 @@
 
             <div>
                 <span class="section-tag dark-tag">
-                    CONTEÚDO JURÍDICO
+                    NOTÍCIAS E ATUALIDADES JURÍDICAS
                 </span>
 
                 <h2>
@@ -1150,13 +1139,13 @@
             <div class="blog-header-right">
 
                 <p>
-                    Acompanhe conteúdos jurídicos preparados
-                    para explicar temas importantes de maneira
-                    clara e acessível.
+                    Acompanhe as principais notícias jurídicas,
+                    decisões judiciais e mudanças na legislação
+                    brasileira.
                 </p>
 
-                <a href="#" class="blog-all">
-                    Ver todos os artigos
+                <a href="blog.html" class="blog-all">
+                    Ver todas as notícias
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
 
@@ -1164,143 +1153,97 @@
 
         </div>
 
+        <!-- FILTROS -->
+        <div class="blog-filters" id="blog-filters">
 
-        <div class="blog-grid">
+            <button type="button"
+                    class="blog-filter active"
+                    data-category="todas">
+                Todas
+            </button>
 
-            <!-- ARTIGO PRINCIPAL -->
-            <article class="blog-featured">
+            <button type="button"
+                    class="blog-filter"
+                    data-category="familia">
+                Família
+            </button>
 
-                <a href="#" class="blog-image">
+            <button type="button"
+                    class="blog-filter"
+                    data-category="sucessoes">
+                Sucessões
+            </button>
 
-                    <img
-                        src="assets/images/escritorio.jpeg"
-                        alt="Conteúdo jurídico Costa Matos" loading="lazy" decoding="async">
+            <button type="button"
+                    class="blog-filter"
+                    data-category="patrimonial">
+                Patrimonial
+            </button>
 
-                    <span class="blog-category">
-                        Direito
-                    </span>
+            <button type="button"
+                    class="blog-filter"
+                    data-category="imobiliario">
+                Imobiliário
+            </button>
 
-                </a>
+            <button type="button"
+                    class="blog-filter"
+                    data-category="tributario">
+                Tributário
+            </button>
 
+            <button type="button"
+                    class="blog-filter"
+                    data-category="previdenciario">
+                Previdenciário
+            </button>
 
-                <div class="blog-featured-content">
+            <button type="button"
+                    class="blog-filter"
+                    data-category="criminal">
+                Criminal
+            </button>
 
-                    <div class="blog-date">
-                        <i class="fa-regular fa-calendar"></i>
-                        18 Setembro 2026
-                    </div>
+            <button type="button"
+                    class="blog-filter"
+                    data-category="empresarial">
+                Empresarial
+            </button>
 
-                    <h3>
-                        <a href="#">
-                            Título do principal conteúdo jurídico
-                            publicado pelo escritório
-                        </a>
-                    </h3>
+            <button type="button"
+                    class="blog-filter"
+                    data-category="extrajudicial">
+                Extrajudicial
+            </button>
 
-                    <p>
-                        Uma breve introdução ao assunto do artigo
-                        pode aparecer neste espaço para apresentar
-                        o conteúdo e incentivar a leitura.
-                    </p>
+        </div>
 
-                    <a href="#" class="read-more">
-                        Ler artigo
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+        <!-- NOTÍCIAS GERADAS PELO JAVASCRIPT -->
+        <div class="blog-grid" id="blog-grid">
 
-                </div>
+            <p class="blog-loading" role="status">
+                Carregando notícias jurídicas...
+            </p>
 
-            </article>
+        </div>
 
+        <!-- INFORMAÇÕES SOBRE AS FONTES -->
+        <div class="blog-disclaimer">
 
-            <!-- ARTIGOS LATERAIS -->
-            <div class="blog-side">
+            <i class="fa-solid fa-circle-info"></i>
 
-
-                <article class="blog-card">
-
-                    <a href="#" class="blog-card-image">
-
-                        <img
-                            src="assets/images/advogada-escritorio.jpeg"
-                            alt="Artigo jurídico" loading="lazy" decoding="async">
-
-                        <span class="blog-category">
-                            Família
-                        </span>
-
-                    </a>
-
-
-                    <div class="blog-card-content">
-
-                        <div class="blog-date">
-                            <i class="fa-regular fa-calendar"></i>
-                            10 Setembro 2026
-                        </div>
-
-                        <h3>
-                            <a href="#">
-                                Título de outro conteúdo publicado
-                                pelo escritório
-                            </a>
-                        </h3>
-
-                        <a href="#" class="read-more">
-                            Ler artigo
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <article class="blog-card">
-
-                    <a href="#" class="blog-card-image">
-
-                        <img
-                            src="assets/images/advogado.jpeg"
-                            alt="Artigo jurídico" loading="lazy" decoding="async">
-
-                        <span class="blog-category">
-                            Informação
-                        </span>
-
-                    </a>
-
-
-                    <div class="blog-card-content">
-
-                        <div class="blog-date">
-                            <i class="fa-regular fa-calendar"></i>
-                            02 Setembro 2026
-                        </div>
-
-                        <h3>
-                            <a href="#">
-                                Entenda seus direitos e saiba
-                                quando procurar orientação jurídica
-                            </a>
-                        </h3>
-
-                        <a href="#" class="read-more">
-                            Ler artigo
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                    </div>
-
-                </article>
-
-            </div>
+            <p>
+                As notícias apresentadas são provenientes
+                de fontes externas, possuem caráter informativo
+                e não substituem a orientação jurídica individualizada.
+            </p>
 
         </div>
 
     </div>
 
 </section>
+
 
 <!-- CTA -->
 <section class="cta">
@@ -1425,7 +1368,7 @@
                         <span>E-MAIL</span>
 
                         <a href="#">
-                            costamatosadv.com.br
+                            costaematos.adv@outlook.com
                         </a>
 
                     </div>
@@ -1674,7 +1617,7 @@
             <div class="footer-brand">
 
                 <img
-                    src="assets/images/logo.jpeg"
+                    src="assets/images/logo.png"
                     alt="Costa Matos Advogados" loading="lazy" decoding="async">
 
                 <p>
@@ -1765,6 +1708,7 @@
 
 
     <script src="src/js/script.js"></script>
+    <script src="src/js/blog.js" defer></script>
 
 </body>
 </html>

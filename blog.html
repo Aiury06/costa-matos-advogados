@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Costa Matos Advogados - Escritório de advocacia em Brasília-DF com atuação em todo o território nacional.">
+
+    <title>Costa Matos Advogados | Brasília - DF</title>
+
+    <link rel="stylesheet" href="src/css/style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+          <link rel="icon"
+           type="image/png"
+           href="assets/images/icone.png">
+</head>
+
+<body class="tema-marrom">
+
+    <!-- BARRA SUPERIOR -->
+<div class="top-bar" id="top-bar">
+    <div class="container top-bar-container">
+
+        <div class="top-bar-location">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Brasília/DF • Atendimento em todo o Brasil</span>
+        </div>
+
+        <div class="top-bar-right">
+            <span>
+                <i class="fa-solid fa-scale-balanced"></i>
+                Advocacia especializada
+            </span>
+
+            <a href="https://wa.me/5561994092325"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                (61) 99409-2325
+            </a>
+        </div>
+
+    </div>
+</div>
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container header-container">
+
+            <a href="#inicio" class="logo">
+                <img src="assets/images/logo.png"
+                     alt="Costa Matos Advogados">
+            </a>
+
+            <nav class="nav" id="nav">
+
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#escritorio">O Escritório</a>
+                <a href="index.html#servicos">Serviços</a>
+                <a href="index.html#equipe">Equipe</a>
+                <a href="index.html#depoimentos">Depoimentos</a>
+                <a href="index.html#videos">Vídeos</a>
+                <a href="index.html#blog">Blog</a>
+
+                <a href="https://wa.me/5561994092325?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+   class="btn-primary"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+    Fale com um Advogado
+</a>
+
+            </nav>
+
+            <button class="menu-mobile"
+                    id="menu-mobile"
+                    aria-label="Abrir menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+<!-- PÁGINA DE NOTÍCIAS JURÍDICAS -->
+
+<main class="blog-page">
+
+    <section class="blog-page-hero">
+
+        <div class="container">
+
+            <span class="section-tag">
+                CONTEÚDO JURÍDICO
+            </span>
+
+            <h1>
+                Notícias e atualidades
+                <span>jurídicas.</span>
+            </h1>
+
+            <p>
+                Acompanhe decisões judiciais, mudanças na legislação
+                e informações relevantes sobre seus direitos.
+            </p>
+
+            <a href="index.html" class="blog-back">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar à página inicial
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="blog blog-page-content">
+
+        <div class="container">
+
+            <!-- PESQUISA -->
+
+            <div class="blog-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="blog-search"
+                    aria-label="Pesquisar notícias jurídicas"
+                    placeholder="Pesquisar notícias jurídicas...">
+
+            </div>
+
+            <!-- FILTROS -->
+
+            <div class="blog-filters" id="blog-filters">
+
+                <button type="button" class="blog-filter active"
+                        data-category="todas">Todas</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="familia">Família</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="sucessoes">Sucessões</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="patrimonial">Patrimonial</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="imobiliario">Imobiliário</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="tributario">Tributário</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="previdenciario">Previdenciário</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="criminal">Criminal</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="empresarial">Empresarial</button>
+
+                <button type="button" class="blog-filter"
+                        data-category="extrajudicial">Extrajudicial</button>
+
+            </div>
+
+            <!-- QUANTIDADE DE NOTÍCIAS -->
+
+            <p id="blog-results" class="blog-results"
+               aria-live="polite"></p>
+
+            <!-- LISTAGEM -->
+
+            <div class="blog-grid blog-grid-full"
+                 id="blog-grid"
+                 data-mode="full">
+
+                <p class="blog-loading">
+                    Carregando notícias jurídicas...
+                </p>
+
+            </div>
+
+            <!-- PAGINAÇÃO -->
+
+            <div class="blog-pagination"
+                 id="blog-pagination">
+            </div>
+
+            <!-- AVISO -->
+
+            <div class="blog-disclaimer">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <p>
+                    As notícias apresentadas são provenientes
+                    de fontes externas, possuem caráter informativo
+                    e não substituem a orientação jurídica individualizada.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5561994092325?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+       class="whatsapp"
+       aria-label="Fale conosco pelo WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <script src="src/js/script.js"></script>
+    <script src="src/js/blog.js" defer></script>
+
+</body>
+</html>

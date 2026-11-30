@@ -5089,9 +5089,1877 @@ body.topbar-hidden .header {
     font-family: 'Cormorant Garamond', serif;
 }
 
+/* MANTER TÍTULOS ELEGANTES */
+.office-page-content .about-value h4 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
 @media (max-width: 650px) {
     .office-page-content .about-value p {
         font-size: 13px;
         line-height: 1.85;
     }
+}
+
+
+/* ==========================================
+   COSTA E MATOS - DARK THEME
+   ========================================== */
+
+body {
+    background: #0b1724;
+    color: #f5f5f2;
+}
+
+/* CABEÇALHO */
+.header,
+.home-page .header {
+    background: #07111b;
+    border-bottom: 1px solid rgba(193,189,88,.2);
+}
+
+.header .nav > a:not(.btn-primary):not(.btn-header) {
+    color: #f5f5f2;
+}
+
+.header .nav > a:hover {
+    color: #c1bd58;
+}
+
+.menu-mobile {
+    color: #ffffff;
+}
+
+/* FUNDO DE TODAS AS SEÇÕES PRINCIPAIS */
+.about,
+.home-page .about,
+.services,
+.home-page .services,
+.team,
+.testimonials,
+.videos,
+.blog,
+.office-page-content {
+    background: #0b1724;
+}
+
+/* TÍTULOS */
+.about-content h2,
+.home-page .about-content h2,
+.services-header h2,
+.team-header h2,
+.testimonials-header h2,
+.videos-header h2,
+.blog-header h2,
+.office-page-content .about-method-header h3 {
+    color: #ffffff;
+}
+
+/* DESTAQUES DOURADOS */
+.about-content h2 span,
+.home-page .about-content h2 span,
+.services-header h2 span,
+.team-header h2 span,
+.testimonials-header h2 span,
+.videos-header h2 span,
+.blog-header h2 span,
+.office-page-content .about-method-header h3 span {
+    color: #c1bd58;
+}
+
+/* DESCRIÇÕES DAS SEÇÕES */
+.about-content p,
+.home-page .about-content p,
+.home-page .about-content .about-lead,
+.services-header > p,
+.team-header > p,
+.testimonials-header > p,
+.videos-header > p,
+.blog-header-right p {
+    color: #cbd3da;
+}
+
+/* NEGRITOS */
+.about-content strong,
+.home-page .about-content strong {
+    color: #ffffff;
+}
+
+/* CARDS DE SERVIÇOS */
+.service-card,
+.home-page .service-card {
+    background: #132536;
+    border-color: rgba(193,189,88,.18);
+}
+
+.service-card h3,
+.home-page .service-card h3 {
+    color: #ffffff;
+}
+
+.service-card p,
+.home-page .service-card p {
+    color: #cbd3da;
+}
+
+.service-card > a:not(.service-whatsapp),
+.home-page .service-card > a:not(.service-whatsapp) {
+    color: #c1bd58;
+}
+
+.service-number {
+    color: rgba(193,189,88,.5);
+}
+
+.service-card:not(.service-contact):hover,
+.home-page .service-card:hover {
+    background: #1b3448;
+}
+
+/* EQUIPE */
+.team-info {
+    border-bottom-color: rgba(193,189,88,.25);
+}
+
+.team-info h3 {
+    color: #ffffff;
+}
+
+.team-info p {
+    color: #cbd3da;
+}
+
+.team-role {
+    color: #c1bd58;
+}
+
+/* CARDS - NOSSA FORMA DE ATUAR */
+.office-page-content .about-value {
+    background: #132536;
+    border: 1px solid rgba(193,189,88,.2);
+    border-top: 3px solid #a6a33a;
+}
+
+.office-page-content .about-value h4 {
+    color: #ffffff;
+}
+
+.office-page-content .about-value p {
+    color: #cbd3da;
+    font-family: 'Manrope', sans-serif;
+}
+
+.office-page-content .about-areas p,
+.office-page-content .about-areas p strong {
+    color: #f5f5f2;
+}
+
+.office-page-content .about-small-title {
+    color: #c1bd58;
+}
+
+/* BOTÕES DOURADOS */
+.btn-primary,
+.about-more-btn {
+    background: #a6a33a;
+    color: #0b1724;
+}
+
+.btn-primary:hover,
+.about-more-btn:hover {
+    background: #c1bd58;
+    color: #0b1724;
+}
+
+/* MENU MOBILE */
+@media (max-width: 1000px) {
+    .header .nav,
+    .home-page .header .nav {
+        background: #07111b;
+    }
+
+    .header .nav > a:not(.btn-primary):not(.btn-header) {
+        color: #ffffff;
+    }
+}
+
+
+/* =====================================
+   CORREÇÃO DEFINITIVA DOS NEGRITOS
+   ===================================== */
+
+/* Textos da apresentação do escritório */
+.home-page .about .about-content p,
+.home-page .about .about-content .about-lead {
+    color: #dce1e5 !important;
+}
+
+/* Palavras em negrito */
+.home-page .about .about-content p strong,
+.home-page .about .about-content p b,
+.home-page .about .about-content .about-lead strong {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    font-weight: 700;
+    -webkit-text-fill-color: #ffffff;
+}
+
+/* Negritos da página Conheça nosso Escritório */
+.office-page-content .about-areas p strong,
+.office-page-content .about-areas p b {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #ffffff;
+}
+
+
+/* =====================================
+   BLOG - CORREÇÃO DO TEMA ESCURO
+   ===================================== */
+
+/* Fundo da seção */
+.home-page .blog {
+    background: #0b1724;
+}
+
+/* Títulos dos artigos */
+.home-page .blog h2,
+.home-page .blog h3,
+.home-page .blog h4,
+.home-page .blog a:not(.blog-category) {
+    color: #ffffff;
+}
+
+/* Descrições e resumos */
+.home-page .blog p {
+    color: #cbd3da;
+    opacity: 1;
+}
+
+/* Datas e informações secundárias */
+.home-page .blog .blog-date,
+.home-page .blog time {
+    color: #bfc7ce;
+}
+
+/* Destaques dourados */
+.home-page .blog .section-tag,
+.home-page .blog .blog-category,
+.home-page .blog .fa-arrow-right,
+.home-page .blog .fa-arrow-up-right {
+    color: #c1bd58;
+}
+
+/* Links ao passar o mouse */
+.home-page .blog a:hover {
+    color: #c1bd58;
+}
+
+/* Preserva os rótulos sobre as imagens */
+.home-page .blog .blog-category {
+    background: #a6a33a;
+    color: #ffffff;
+}
+
+/* =====================================
+   EQUIPE - FONTE DAS ESPECIALIDADES
+   ===================================== */
+
+.team-info p {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+/* =====================================
+   CORREÇÃO DA LOGO DO RODAPÉ
+   ===================================== */
+
+.footer .footer-brand img {
+    display: block;
+    width: 180px;
+    height: auto;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    filter: none !important;
+}
+
+.footer .footer-brand {
+    background: transparent;
+}
+
+
+/* ==========================================
+   ESCRITÓRIO - TIPOGRAFIA MANROPE
+   ========================================== */
+
+/* Textos dos cinco cards */
+.office-page-content .about-values .about-value p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0;
+    color: #dce1e5;
+}
+
+/* Textos inferiores - Nosso Propósito */
+.office-page-content .about-closing .about-closing-text p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0;
+    color: #dce1e5;
+}
+
+/* Preservar a fonte dos títulos */
+.office-page-content .about-value h4,
+.office-page-content .about-closing-title h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+
+/* ==========================================
+   ÁREAS DE ATUAÇÃO - TEMA ESCURO
+   ========================================== */
+
+/* Fundo principal da seção de serviços */
+.area-services {
+    background: #0b1724;
+}
+
+/* Título da seção */
+.area-services .area-services-header h2 {
+    color: #ffffff;
+}
+
+/* Destaque dourado do título */
+.area-services .area-services-header h2 span {
+    color: #c1bd58;
+}
+
+/* Texto superior */
+.area-services .section-tag {
+    color: #c1bd58;
+    opacity: 1;
+}
+
+/* Cards dos serviços */
+.area-services .area-item {
+    background: #132536;
+    border-color: rgba(193, 189, 88, 0.25);
+}
+
+/* Cabeçalho clicável dos cards */
+.area-services .area-item-header {
+    background: transparent;
+    color: #ffffff;
+}
+
+/* Nomes dos serviços */
+.area-services .area-item-header h3 {
+    color: #ffffff;
+}
+
+/* Numeração e ícones */
+.area-services .area-item-number,
+.area-services .area-item-icon {
+    color: #c1bd58;
+}
+
+/* Descrição exibida ao abrir um serviço */
+.area-services .area-item-content {
+    background: transparent;
+}
+
+.area-services .area-item-content p {
+    font-family: 'Manrope', sans-serif;
+    color: #cbd3da;
+    line-height: 1.85;
+}
+
+/* Serviço aberto */
+.area-services .area-item.active {
+    background: #192f42;
+    border-color: rgba(193, 189, 88, 0.45);
+}
+
+/* Efeito ao passar o mouse */
+@media (hover: hover) {
+    .area-services .area-item:hover {
+        background: #192f42;
+    }
+}
+
+
+/* ==========================================
+   INTRODUÇÃO DOS SERVIÇOS - TEMA ESCURO
+   ========================================== */
+
+/* Fundo da seção */
+.area-intro {
+    background: #0b1724;
+}
+
+/* Título principal */
+.area-intro .area-intro-title h2 {
+    color: #ffffff;
+}
+
+/* Destaque dourado do título */
+.area-intro .area-intro-title h2 strong {
+    color: #c1bd58 !important;
+    -webkit-text-fill-color: #c1bd58;
+}
+
+/* Texto pequeno acima do título */
+.area-intro .area-intro-title > span {
+    color: #c1bd58;
+    opacity: 1;
+}
+
+/* Parágrafos da introdução */
+.area-intro .area-intro-text p {
+    font-family: 'Manrope', sans-serif;
+    color: #dce1e5;
+    font-weight: 400;
+    line-height: 1.9;
+    opacity: 1;
+}
+
+/* ==========================================
+   TEMA MARROM - COSTA MATOS ADVOGADOS
+   TESTE DE IDENTIDADE VISUAL
+   ========================================== */
+
+body.tema-marrom {
+    --navy: #1c130f;
+    --gold: #b89a62;
+    --gold-light: #d7b77b;
+    --off-white: #f3e8d8;
+
+    --brown-main: #1c130f;
+    --brown-secondary: #302019;
+    --brown-card: #483025;
+    --brown-text: #e1d3c3;
+}
+
+/* Fundo principal */
+body.tema-marrom,
+body.tema-marrom .header,
+body.tema-marrom .footer,
+body.tema-marrom .hero,
+body.tema-marrom .about,
+body.tema-marrom .services,
+body.tema-marrom .team,
+body.tema-marrom .testimonials,
+body.tema-marrom .videos,
+body.tema-marrom .blog,
+body.tema-marrom .area-hero,
+body.tema-marrom .area-intro,
+body.tema-marrom .area-services,
+body.tema-marrom .office-page-hero,
+body.tema-marrom .office-page-content {
+    background-color: var(--brown-main);
+}
+
+/* Cards e blocos internos */
+body.tema-marrom .service-card,
+body.tema-marrom .review-card,
+body.tema-marrom .about-value,
+body.tema-marrom .area-item {
+    background-color: var(--brown-secondary);
+    border-color: rgba(184, 154, 98, 0.3);
+}
+
+/* Títulos */
+body.tema-marrom h1,
+body.tema-marrom h2,
+body.tema-marrom h3,
+body.tema-marrom h4 {
+    color: #f3e8d8;
+}
+
+/* Textos comuns */
+body.tema-marrom p {
+    color: var(--brown-text);
+}
+
+/* Negritos */
+body.tema-marrom p strong,
+body.tema-marrom p b {
+    color: #ffffff;
+    -webkit-text-fill-color: #ffffff;
+}
+
+/* Destaques */
+body.tema-marrom .section-tag,
+body.tema-marrom .hero h1 span,
+body.tema-marrom .about h2 span,
+body.tema-marrom .services h2 span,
+body.tema-marrom .team h2 span,
+body.tema-marrom .area-intro h2 strong,
+body.tema-marrom .area-services h2 span {
+    color: var(--gold-light);
+}
+
+/* Botões principais */
+body.tema-marrom .btn-primary,
+body.tema-marrom .about-more-btn,
+body.tema-marrom .area-btn,
+body.tema-marrom .area-cta-button {
+    background: var(--gold);
+    color: var(--brown-main);
+    border-color: var(--gold);
+}
+
+/* Ícones dentro dos botões */
+body.tema-marrom .btn-primary i,
+body.tema-marrom .area-cta-button i {
+    color: inherit;
+}
+
+/* Hover */
+body.tema-marrom .btn-primary:hover,
+body.tema-marrom .area-cta-button:hover {
+    background: var(--gold-light);
+    color: var(--brown-main);
+}
+
+/* Links de navegação */
+body.tema-marrom .nav a:not(.btn-primary),
+body.tema-marrom .footer-column a {
+    color: #f3e8d8;
+}
+
+/* Campos do formulário */
+body.tema-marrom input,
+body.tema-marrom textarea,
+body.tema-marrom select {
+    background-color: var(--brown-secondary);
+    color: #ffffff;
+    border-color: rgba(184, 154, 98, 0.4);
+}
+
+/* ==========================================
+   TEMA MARROM - CARDS DE VÍDEOS
+   ========================================== */
+
+/* Fundo dos cards */
+body.tema-marrom .videos .video-card,
+body.tema-marrom .videos .video-info,
+body.tema-marrom .videos .video-content {
+    background-color: #302019;
+}
+
+/* Títulos */
+body.tema-marrom .videos .video-card h3,
+body.tema-marrom .videos .video-card h4 {
+    color: #f3e8d8;
+    -webkit-text-fill-color: #f3e8d8;
+}
+
+/* Categorias dos vídeos */
+body.tema-marrom .videos .video-card .video-category,
+body.tema-marrom .videos .video-card .video-tag {
+    color: #d7b77b;
+}
+
+/* Textos e links */
+body.tema-marrom .videos .video-card p,
+body.tema-marrom .videos .video-card a {
+    color: #e1d3c3;
+}
+
+/* Setas e ícones */
+body.tema-marrom .videos .video-card a i {
+    color: #d7b77b;
+}
+
+/* Contorno sutil */
+body.tema-marrom .videos .video-card {
+    border: 1px solid rgba(184, 154, 98, 0.25);
+    overflow: hidden;
+}
+
+/* Destaque ao passar o mouse */
+@media (hover: hover) {
+    body.tema-marrom .videos .video-card:hover {
+        border-color: #b89a62;
+    }
+}
+
+/* ==========================================
+   TEMA MARROM - SEÇÃO DE CONTATO
+   ========================================== */
+
+/* Fundo principal */
+body.tema-marrom .contact {
+    background: #1c130f;
+}
+
+/* Títulos */
+body.tema-marrom .contact h2,
+body.tema-marrom .contact h3,
+body.tema-marrom .contact h4 {
+    color: #f3e8d8;
+    -webkit-text-fill-color: #f3e8d8;
+}
+
+/* Destaques dourados */
+body.tema-marrom .contact h2 span,
+body.tema-marrom .contact .section-tag {
+    color: #d7b77b;
+    -webkit-text-fill-color: #d7b77b;
+}
+
+/* Textos comuns */
+body.tema-marrom .contact p,
+body.tema-marrom .contact a {
+    color: #e1d3c3;
+}
+
+/* Informações de contato */
+body.tema-marrom .contact-info,
+body.tema-marrom .contact-info p,
+body.tema-marrom .contact-info a {
+    color: #f3e8d8;
+}
+
+/* Ícones */
+body.tema-marrom .contact-info i {
+    color: #d7b77b;
+}
+
+/* Formulário */
+body.tema-marrom .contact-form {
+    background: #302019;
+}
+
+/* Títulos e descrições do formulário */
+body.tema-marrom .contact-form h3,
+body.tema-marrom .contact-form h4 {
+    color: #f3e8d8;
+    -webkit-text-fill-color: #f3e8d8;
+}
+
+body.tema-marrom .contact-form p {
+    color: #e1d3c3;
+}
+
+/* Labels */
+body.tema-marrom .contact-form label {
+    color: #f3e8d8;
+}
+
+/* Campos */
+body.tema-marrom .contact-form input,
+body.tema-marrom .contact-form select,
+body.tema-marrom .contact-form textarea {
+    background: #483025;
+    color: #ffffff;
+    border: 1px solid #735842;
+}
+
+/* Placeholders */
+body.tema-marrom .contact-form input::placeholder,
+body.tema-marrom .contact-form textarea::placeholder {
+    color: #c5b6a9;
+    opacity: 1;
+}
+
+/* Campos selecionados */
+body.tema-marrom .contact-form input:focus,
+body.tema-marrom .contact-form select:focus,
+body.tema-marrom .contact-form textarea:focus {
+    outline: 2px solid #b89a62;
+    outline-offset: 1px;
+}
+
+/* Botão de envio */
+body.tema-marrom .contact-form .form-button {
+    background: #b89a62;
+    color: #1c130f;
+    border: none;
+}
+
+body.tema-marrom .contact-form .form-button:hover {
+    background: #d7b77b;
+}
+
+/* ==========================================
+   TEMA MARROM - FORMULÁRIO DE CONTATO
+   ========================================== */
+
+/* Caixa externa do formulário */
+body.tema-marrom .contact-form-box {
+    background: #302019;
+    border: 1px solid rgba(184, 154, 98, 0.3);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto superior */
+body.tema-marrom .contact-form-box .form-small {
+    color: #d7b77b;
+}
+
+/* Título */
+body.tema-marrom .contact-form-box h3 {
+    color: #f3e8d8;
+    -webkit-text-fill-color: #f3e8d8;
+}
+
+/* Descrição */
+body.tema-marrom .contact-form-box > p {
+    font-family: 'Manrope', sans-serif;
+    color: #e1d3c3;
+    opacity: 1;
+}
+
+/* Fundo interno do formulário */
+body.tema-marrom .contact-form-box .contact-form {
+    background: transparent;
+}
+
+/* Labels */
+body.tema-marrom .contact-form-box .form-group label {
+    font-family: 'Manrope', sans-serif;
+    color: #f3e8d8;
+}
+
+/* Campos */
+body.tema-marrom .contact-form-box input,
+body.tema-marrom .contact-form-box select,
+body.tema-marrom .contact-form-box textarea {
+    background: #483025;
+    color: #ffffff;
+    border: 1px solid #735842;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* Placeholders */
+body.tema-marrom .contact-form-box input::placeholder,
+body.tema-marrom .contact-form-box textarea::placeholder {
+    color: #c5b6a9;
+    opacity: 1;
+}
+
+/* Opções do select */
+body.tema-marrom .contact-form-box select option {
+    background: #302019;
+    color: #ffffff;
+}
+
+/* Foco nos campos */
+body.tema-marrom .contact-form-box input:focus,
+body.tema-marrom .contact-form-box select:focus,
+body.tema-marrom .contact-form-box textarea:focus {
+    outline: 2px solid #b89a62;
+    outline-offset: 1px;
+    border-color: #b89a62;
+}
+
+/* Botão de envio */
+body.tema-marrom .contact-form-box .form-button {
+    background: #b89a62;
+    color: #1c130f;
+    border: 1px solid #b89a62;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+}
+
+/* Ícone do botão */
+body.tema-marrom .contact-form-box .form-button i {
+    color: #1c130f;
+}
+
+/* Hover */
+body.tema-marrom .contact-form-box .form-button:hover {
+    background: #d7b77b;
+    border-color: #d7b77b;
+}
+
+/* ==========================================
+   TEMA MARROM - CTA DE CONTATO
+   ========================================== */
+
+/* Fundo bronze */
+body.tema-marrom .area-cta {
+    background: #b69a65;
+}
+
+/* Texto pequeno */
+body.tema-marrom .area-cta .section-tag {
+    color: #302019;
+    opacity: 1;
+}
+
+/* Título principal */
+body.tema-marrom .area-cta h2 {
+    color: #241711;
+    -webkit-text-fill-color: #241711;
+}
+
+/* Descrição */
+body.tema-marrom .area-cta p {
+    color: #39291f;
+    opacity: 1;
+}
+
+/* Botão do WhatsApp */
+body.tema-marrom .area-cta a {
+    background: #241711;
+    border: 1px solid #241711;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Textos dentro do botão */
+body.tema-marrom .area-cta a span,
+body.tema-marrom .area-cta a strong {
+    color: #ffffff;
+    -webkit-text-fill-color: #ffffff;
+}
+
+/* Ícones */
+body.tema-marrom .area-cta a i {
+    color: #d7b77b;
+}
+
+/* Hover */
+body.tema-marrom .area-cta a:hover {
+    background: #483025;
+    border-color: #483025;
+}
+
+/* ==========================================
+   BLOG - YOUTUBE E INSTAGRAM
+   ========================================== */
+
+body.tema-marrom .blog {
+    background: #1c130f;
+}
+
+/* YOUTUBE */
+
+.youtube-cover {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.youtube-cover img {
+    display: block;
+    width: 100%;
+    transition: transform .4s ease;
+}
+
+.youtube-cover:hover img {
+    transform: scale(1.03);
+}
+
+.youtube-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 80px;
+    height: 80px;
+
+    background: rgba(28, 19, 15, .85);
+    color: #ffffff;
+    border-radius: 50%;
+
+    font-size: 36px;
+    transition: background .3s ease;
+}
+
+.youtube-cover:hover .youtube-play {
+    background: #c4302b;
+}
+
+/* INSTAGRAM - CABEÇALHO */
+
+.reels-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.reels-header > span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #d7b77b;
+}
+
+/* CONTROLES */
+
+.reels-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.reels-controls button {
+    width: 36px;
+    height: 36px;
+
+    background: transparent;
+    color: #d7b77b;
+    border: 1px solid #735842;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.reels-controls button:hover {
+    background: #b89a62;
+    color: #1c130f;
+}
+
+/* LISTA DE REELS */
+
+.reels-track {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARDS */
+
+.reels-track .blog-card {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+
+    background: #302019;
+    border: 1px solid rgba(184, 154, 98, .25);
+    padding: 0;
+    margin: 0;
+
+    overflow: hidden;
+    animation: reelFade .5s ease;
+}
+
+.reels-track .blog-card-image {
+    position: relative;
+    display: block;
+    height: 145px;
+    overflow: hidden;
+}
+
+.reels-track .blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reels-track .blog-card-content {
+    padding: 15px 15px 15px 0;
+}
+
+.reels-track .blog-card h3 {
+    color: #f3e8d8;
+    font-size: 23px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.reels-track .blog-date {
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+}
+
+.reels-track .read-more {
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+}
+
+/* ÍCONE SOBRE A CAPA */
+
+.reel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    background: rgba(28, 19, 15, .8);
+    color: #ffffff;
+}
+
+/* LINK DO PERFIL */
+
+.instagram-all {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 15px;
+    margin-top: 20px;
+
+    border: 1px solid #735842;
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.instagram-all:hover {
+    background: #b89a62;
+    color: #1c130f;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes reelFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-side {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .reels-track .blog-card {
+        grid-template-columns: 95px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .reels-track .blog-card h3 {
+        font-size: 20px;
+    }
+
+    .reels-track .blog-card-image {
+        height: 130px;
+    }
+
+    .youtube-play {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reels-track .blog-card {
+        animation: none;
+    }
+}
+/* ==========================================
+   VÍDEOS - YOUTUBE E INSTAGRAM
+   ========================================== */
+
+body.tema-marrom .videos {
+    background: #1c130f;
+}
+
+/* YOUTUBE - CAPA PROVISÓRIA */
+
+.videos .video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    overflow: hidden;
+    background: #302019;
+}
+
+.youtube-placeholder {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+}
+
+.youtube-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.youtube-placeholder:hover img {
+    transform: scale(1.04);
+}
+
+.youtube-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: rgba(28, 19, 15, .65);
+    color: #ffffff;
+    text-align: center;
+}
+
+.youtube-overlay i {
+    font-size: 65px;
+    color: #ffffff;
+}
+
+.youtube-overlay span {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #d7b77b;
+}
+
+.youtube-overlay strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+/* PLAYER DO YOUTUBE */
+
+.videos .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* INFORMAÇÕES DO VÍDEO PRINCIPAL */
+
+body.tema-marrom .videos .video-main-info {
+    background: #302019;
+}
+
+body.tema-marrom .videos .video-main-info h3 {
+    color: #f3e8d8;
+}
+
+body.tema-marrom .videos .video-main-info p {
+    font-family: 'Manrope', sans-serif;
+    color: #e1d3c3;
+    opacity: 1;
+}
+
+body.tema-marrom .videos .video-main-info > span {
+    color: #d7b77b;
+}
+
+.video-channel-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* INSTAGRAM - CABEÇALHO */
+
+.reels-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.reels-header > span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #d7b77b;
+}
+
+.reels-header > span i {
+    font-size: 22px;
+}
+
+/* CONTROLES */
+
+.reels-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.reels-controls button {
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    border: 1px solid #735842;
+    color: #d7b77b;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.reels-controls button:hover {
+    background: #b89a62;
+    color: #1c130f;
+}
+
+/* CARROSSEL */
+
+.reels-track {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+body.tema-marrom .reels-track .video-item {
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    min-height: 150px;
+    background: #302019;
+    border: 1px solid rgba(184, 154, 98, .25);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    animation: reelEntrada .5s ease;
+}
+
+.reels-track .video-thumbnail {
+    position: relative;
+    display: block;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+}
+
+.reels-track .video-thumbnail img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reels-track .video-play {
+    pointer-events: none;
+}
+
+body.tema-marrom .reels-track .video-info {
+    background: #302019;
+    padding: 20px;
+}
+
+body.tema-marrom .reels-track .video-info h3 {
+    color: #f3e8d8;
+    font-size: 23px;
+    line-height: 1.25;
+}
+
+body.tema-marrom .reels-track .video-info span {
+    color: #d7b77b;
+}
+
+body.tema-marrom .reels-track .video-info a {
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+}
+
+/* INDICADORES DO CARROSSEL */
+
+.reels-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.reels-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #735842;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.reels-dot.active {
+    background: #d7b77b;
+    transform: scale(1.3);
+}
+
+/* LINKS DAS REDES SOCIAIS */
+
+.videos-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+body.tema-marrom .videos-social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 22px;
+    background: transparent;
+    border: 1px solid #b89a62;
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+body.tema-marrom .videos-social-links a:hover {
+    background: #b89a62;
+    color: #1c130f;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes reelEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .videos .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .videos .video-list {
+        margin-top: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .youtube-overlay i {
+        font-size: 45px;
+    }
+
+    .youtube-overlay strong {
+        font-size: 24px;
+    }
+
+    body.tema-marrom .reels-track .video-item {
+        grid-template-columns: 35% minmax(0, 1fr);
+        min-height: 130px;
+    }
+
+    .reels-track .video-thumbnail {
+        min-height: 130px;
+    }
+
+    body.tema-marrom .reels-track .video-info {
+        padding: 15px;
+    }
+
+    body.tema-marrom .reels-track .video-info h3 {
+        font-size: 20px;
+    }
+
+    .videos-social-links {
+        width: 100%;
+    }
+
+    .videos-social-links a {
+        flex: 1;
+    }
+
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reels-track .video-item {
+        animation: none !important;
+    }
+
+}
+
+/* ==========================================
+   BLOG - NOTÍCIAS JURÍDICAS
+   ========================================== */
+
+body.tema-marrom .blog {
+    background: #1c130f;
+}
+
+/* FILTROS */
+
+.blog-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.blog-filter {
+    padding: 10px 18px;
+    background: transparent;
+    border: 1px solid #735842;
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.blog-filter:hover,
+.blog-filter.active {
+    background: #b89a62;
+    border-color: #b89a62;
+    color: #1c130f;
+}
+
+/* FUNDO DOS CARDS */
+
+body.tema-marrom .blog-featured,
+body.tema-marrom .blog-featured-content,
+body.tema-marrom .blog-card,
+body.tema-marrom .blog-card-content {
+    background: #302019;
+}
+
+/* TÍTULOS */
+
+body.tema-marrom .blog-featured h3,
+body.tema-marrom .blog-featured h3 a,
+body.tema-marrom .blog-card h3,
+body.tema-marrom .blog-card h3 a {
+    color: #f3e8d8;
+}
+
+/* DESCRIÇÕES */
+
+body.tema-marrom .blog-featured p,
+body.tema-marrom .blog-card p {
+    font-family: 'Manrope', sans-serif;
+    color: #e1d3c3;
+}
+
+/* DATA E FONTE */
+
+body.tema-marrom .blog-date {
+    font-family: 'Manrope', sans-serif;
+    color: #d7b77b;
+}
+
+/* LINKS */
+
+body.tema-marrom .blog .read-more,
+body.tema-marrom .blog .blog-all {
+    color: #d7b77b;
+}
+
+body.tema-marrom .blog .read-more:hover {
+    color: #ffffff;
+}
+
+/* MENSAGEM DE CARREGAMENTO */
+
+.blog-loading {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Manrope', sans-serif;
+    color: #e1d3c3;
+}
+
+/* AVISO SOBRE AS FONTES */
+
+.blog-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #735842;
+}
+
+.blog-disclaimer i {
+    color: #d7b77b;
+    margin-top: 4px;
+}
+
+body.tema-marrom .blog-disclaimer p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #c5b6a9;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .blog-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 12px;
+        scrollbar-width: thin;
+        scrollbar-color: #b89a62 #302019;
+    }
+
+    .blog-filter {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+}
+/* BLOG - IDENTIFICAÇÃO DAS FONTES */
+
+body.tema-marrom .blog-source {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 8px 0 12px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    color: #c5b6a9;
+}
+
+body.tema-marrom .blog-source i {
+    color: #d7b77b;
+}
+
+body.tema-marrom .blog-category {
+    background: #b89a62;
+    color: #1c130f;
+}
+
+.blog-filter:focus-visible,
+.blog .read-more:focus-visible {
+    outline: 2px solid #d7b77b;
+    outline-offset: 4px;
+}
+/* BLOG - MESMA TIPOGRAFIA DA SEÇÃO VÍDEOS */
+
+/* Notícia principal */
+body.tema-marrom .blog-featured h3,
+body.tema-marrom .blog-featured h3 a {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 30px !important;
+    font-weight: 500 !important;
+    line-height: 1.25;
+    letter-spacing: normal;
+    text-transform: none !important;
+    color: #f3e8d8;
+}
+
+/* Notícias laterais */
+body.tema-marrom .blog-card h3,
+body.tema-marrom .blog-card h3 a {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 23px !important;
+    font-weight: 500 !important;
+    line-height: 1.25;
+    letter-spacing: normal;
+    text-transform: none !important;
+    color: #f3e8d8;
+}
+
+/* ==========================================
+   PÁGINA COMPLETA DO BLOG
+   ========================================== */
+
+.blog-page {
+    background: #1c130f;
+}
+
+/* APRESENTAÇÃO */
+
+.blog-page-hero {
+    padding: 100px 0 60px;
+    background: #302019;
+    text-align: center;
+}
+
+.blog-page-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 500;
+    color: #f3e8d8;
+    margin: 20px 0;
+}
+
+.blog-page-hero h1 span {
+    color: #d7b77b;
+}
+
+.blog-page-hero p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.blog-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+/* CONTEÚDO */
+
+.blog-page-content {
+    padding: 60px 0 90px;
+}
+
+/* PESQUISA */
+
+.blog-search {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    background: #302019;
+    border: 1px solid #735842;
+}
+
+.blog-search i {
+    color: #d7b77b;
+}
+
+body.tema-marrom .blog-search input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #f3e8d8;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+}
+
+.blog-search input::placeholder {
+    color: #c5b6a9;
+}
+
+.blog-search:focus-within {
+    border-color: #d7b77b;
+}
+
+/* QUANTIDADE DE RESULTADOS */
+
+body.tema-marrom .blog-results {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    color: #c5b6a9;
+    margin: 20px 0;
+}
+
+/* GRID DE NOTÍCIAS */
+
+.blog .blog-grid-full {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.blog-grid-full .blog-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(184, 154, 98, .25);
+    overflow: hidden;
+}
+
+.blog-grid-full .blog-card-image {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.blog-grid-full .blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.blog-grid-full .blog-card:hover img {
+    transform: scale(1.04);
+}
+
+.blog-grid-full .blog-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+}
+
+body.tema-marrom .blog-grid-full .blog-card h3,
+body.tema-marrom .blog-grid-full .blog-card h3 a {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 25px !important;
+    font-weight: 500 !important;
+    line-height: 1.25;
+    text-transform: none !important;
+    color: #f3e8d8;
+}
+
+.blog-grid-full .read-more {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+/* PAGINAÇÃO */
+
+.blog-pagination {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 45px;
+}
+
+.blog-pagination button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #735842;
+    background: transparent;
+    color: #d7b77b;
+    font-family: 'Manrope', sans-serif;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.blog-pagination button:hover,
+.blog-pagination button.active {
+    background: #b89a62;
+    color: #1c130f;
+    border-color: #b89a62;
+}
+
+.blog-pagination button:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+
+    .blog .blog-grid-full {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .blog .blog-grid-full {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-page-hero {
+        padding: 70px 0 40px;
+    }
+
+    .blog-grid-full .blog-card-image {
+        height: 200px;
+    }
+
+    .blog-grid-full .blog-card-content {
+        padding: 20px;
+    }
+
+}
+/* ==========================================
+   BLOG - IMAGENS DAS NOTÍCIAS
+   ========================================== */
+
+.blog .blog-image,
+.blog .blog-card-image {
+    overflow: hidden;
+    position: relative;
+}
+
+.blog .blog-image img,
+.blog .blog-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .5s ease;
+}
+
+.blog .blog-featured:hover img,
+.blog .blog-card:hover img {
+    transform: scale(1.04);
 }
