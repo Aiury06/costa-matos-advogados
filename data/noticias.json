@@ -1,6 +1,34 @@
 {
-    "atualizado_em": "2026-11-30T22:27:48.671417+00:00",
+    "atualizado_em": "2026-12-01T16:16:50.341904+00:00",
     "noticias": [
+        {
+            "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+            "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-01T15:12:00+00:00"
+        },
+        {
+            "titulo": "MP destina R$ 24,6 milhões a terras indígenas e unidades de conservação",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-destina-r-24-6-milhoes-a-terras-indigenas-e-unidades-de-conservacao",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-01T14:34:03+00:00"
+        },
+        {
+            "titulo": "Lei homenageia legado dos poloneses no Brasil",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-homenageia-legado-dos-poloneses-no-brasil",
+            "fonte": "Agência Senado",
+            "categoria": "sucessoes",
+            "data": "2026-12-01T13:40:38+00:00"
+        },
+        {
+            "titulo": "Projeto aumenta valor máximo para transferência de imóvel sem necessidade de escritura pública",
+            "link": "https://www.camara.leg.br/noticias/1307453-projeto-aumenta-valor-maximo-para-transferencia-de-imovel-sem-necessidade-de-escritura-publica",
+            "fonte": "Agência Câmara",
+            "categoria": "imobiliario",
+            "data": "2026-12-01T12:36:00+00:00"
+        },
         {
             "titulo": "Senado pode votar aumento de punição para uso de celular em presídios",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
