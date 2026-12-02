@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-01T16:16:50.341904+00:00",
+    "atualizado_em": "2026-12-02T15:11:37.347137+00:00",
     "noticias": [
+        {
+            "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-02T15:06:07+00:00"
+        },
+        {
+            "titulo": "Biometria de mãe e bebê em maternidades vai à Câmara",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/biometria-de-mae-e-bebe-em-maternidades-vai-a-camara",
+            "fonte": "Agência Senado",
+            "categoria": "extrajudicial",
+            "data": "2026-12-02T14:42:46+00:00"
+        },
+        {
+            "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-02T14:03:52+00:00"
+        },
+        {
+            "titulo": "Regulamentação da profissão de operador de telemarketing vai a Plenário",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/regulamentacao-da-profissao-de-operador-de-telemarketing-vai-a-plenario",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-02T14:00:32+00:00"
+        },
+        {
+            "titulo": "Punição por violência de gênero e raça no Senado vai a Plenário",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/punicao-por-violencia-de-genero-e-raca-no-senado-vai-a-plenario",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-02T13:42:25+00:00"
+        },
+        {
+            "titulo": "Comissão especial pode votar parecer sobre redução da maioridade penal nesta quarta-feira",
+            "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-reducao-da-maioridade-penal-nesta-quarta-feira",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-02T11:25:00+00:00"
+        },
         {
             "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
             "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
