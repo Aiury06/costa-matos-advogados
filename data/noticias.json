@@ -1,6 +1,20 @@
 {
-    "atualizado_em": "2026-12-03T19:39:52.775555+00:00",
+    "atualizado_em": "2026-12-04T13:28:50.975882+00:00",
     "noticias": [
+        {
+            "titulo": "PEC proíbe que agressor de mulher assuma cargo público",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pec-proibe-que-agressor-de-mulher-assuma-cargo-publico",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-04T12:49:52+00:00"
+        },
+        {
+            "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+            "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-03T20:06:00+00:00"
+        },
         {
             "titulo": "CMO aprova 16 relatórios setoriais do Orçamento de 2027",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027",
