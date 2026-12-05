@@ -1,6 +1,55 @@
 {
-    "atualizado_em": "2026-12-04T13:28:50.975882+00:00",
+    "atualizado_em": "2026-12-05T01:04:41.821347+00:00",
     "noticias": [
+        {
+            "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-04T20:46:15+00:00"
+        },
+        {
+            "titulo": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-04T20:05:20+00:00"
+        },
+        {
+            "titulo": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-04T19:59:59+00:00"
+        },
+        {
+            "titulo": "Áudio: Senado fará sessão especial pelo Dia dos Direitos Humanos nesta segunda",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-fara-sessao-especial-pelo-dia-dos-direitos-humanos-nesta-segunda",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-04T19:50:54+00:00"
+        },
+        {
+            "titulo": "Vídeo: Senado Aprova: Estatuto do Aprendiz",
+            "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-estatuto-do-aprendiz",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-04T19:22:52+00:00"
+        },
+        {
+            "titulo": "País volta a ter Ministério da Segurança Pública",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-04T18:42:08+00:00"
+        },
+        {
+            "titulo": "Áudio: Lei amplia número de servidores com direito a adicional de fronteira",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-04T15:31:29+00:00"
+        },
         {
             "titulo": "PEC proíbe que agressor de mulher assuma cargo público",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pec-proibe-que-agressor-de-mulher-assuma-cargo-publico",
