@@ -1,5 +1,5 @@
 
-name: Atualizar noticias e publicar site
+name: Atualizar noticias juridicas
 
 on:
   schedule:
@@ -7,17 +7,11 @@ on:
 
   workflow_dispatch:
 
-  push:
-    branches:
-      - main
-
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: github-pages
+  group: atualizar-noticias
   cancel-in-progress: false
 
 jobs:
@@ -30,6 +24,8 @@ jobs:
 
       - name: Baixar repositorio
         uses: actions/checkout@v6
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v6
@@ -40,10 +36,7 @@ jobs:
         run: python -m pip install feedparser
 
       - name: Atualizar noticias
-        run: |
-          if ! python scripts/atualizar_noticias.py; then
-            echo "::warning::Falha na coleta. Mantendo noticias anteriores."
-          fi
+        run: python scripts/atualizar_noticias.py
 
       - name: Salvar noticias no repositorio
         run: |
@@ -56,43 +49,6 @@ jobs:
             echo "Nenhuma alteracao encontrada."
           else
             git commit -m "Atualizacao automatica das noticias"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi
-
-      - name: Configurar GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Preparar arquivos do site
-        run: |
-          mkdir -p _site
-
-          rsync -av \
-            --exclude='.git/' \
-            --exclude='.github/' \
-            --exclude='scripts/' \
-            --exclude='_site/' \
-            --exclude='.venv/' \
-            --exclude='.env*' \
-            --exclude='__pycache__/' \
-            ./ _site/
-
-      - name: Enviar arquivos do site
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: "_site"
-
-  publicar:
-
-    needs: atualizar
-
-    runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-
-      - name: Publicar site
-        id: deployment
-        uses: actions/deploy-pages@v4
