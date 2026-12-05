@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Novo artigo | Costa e Matos Advogados</title>
+
+    <link rel="icon" href="../assets/images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <link rel="stylesheet" href="css/editor.css">
+
+    <meta name="robots" content="noindex, nofollow">
+
+</head>
+
+<body class="editor-page">
+
+    <div id="editor-loading" class="dashboard-loading">
+
+        <i class="fa-solid fa-spinner fa-spin"></i>
+
+        <p>Verificando autorização...</p>
+
+    </div>
+
+    <div id="editor-content" hidden>
+
+        <!-- CABEÇALHO -->
+
+        <header class="editor-topbar">
+
+            <img src="../assets/images/logo.png"
+                 alt="Costa e Matos Advogados">
+
+            <a href="painel.html" class="editor-back">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Voltar ao painel
+
+            </a>
+
+        </header>
+
+        <main class="editor-container">
+
+            <section class="editor-heading">
+
+                <span class="admin-tag">
+                    GERENCIAMENTO DE CONTEÚDO
+                </span>
+
+                <h1>Criar novo artigo.</h1>
+
+                <p>
+                    Compartilhe conhecimento jurídico com
+                    os visitantes do escritório.
+                </p>
+
+            </section>
+
+            <form id="artigo-form">
+
+                <div class="editor-card">
+
+                    <!-- TÍTULO -->
+
+                    <div class="editor-field">
+
+                        <label for="titulo">
+                            Título da publicação
+                        </label>
+
+                        <input type="text"
+                               id="titulo"
+                               maxlength="200"
+                               placeholder="Digite o título do artigo..."
+                               required>
+
+                        <small id="slug-preview">
+                            Endereço gerado automaticamente.
+                        </small>
+
+                    </div>
+
+                    <!-- CATEGORIA E AUTOR -->
+
+                    <div class="editor-row">
+
+                        <div class="editor-field">
+
+                            <label for="categoria">
+                                Categoria
+                            </label>
+
+                            <select id="categoria" required>
+
+                                <option value="">
+                                    Selecione uma categoria
+                                </option>
+
+                                <option value="familia">
+                                    Direito de Família
+                                </option>
+
+                                <option value="sucessoes">
+                                    Sucessões
+                                </option>
+
+                                <option value="patrimonial">
+                                    Planejamento Patrimonial
+                                </option>
+
+                                <option value="imobiliario">
+                                    Direito Imobiliário
+                                </option>
+
+                                <option value="tributario">
+                                    Direito Tributário
+                                </option>
+
+                                <option value="previdenciario">
+                                    Direito Previdenciário
+                                </option>
+
+                                <option value="criminal">
+                                    Direito Criminal
+                                </option>
+
+                                <option value="empresarial">
+                                    Direito Empresarial
+                                </option>
+
+                                <option value="extrajudicial">
+                                    Extrajudicial
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="editor-field">
+
+                            <label for="autor">Autor</label>
+
+                            <input type="text"
+                                   id="autor"
+                                   readonly>
+
+                        </div>
+
+                    </div>
+
+                    <!-- RESUMO -->
+
+                    <div class="editor-field">
+
+                        <label for="resumo">
+                            Resumo da publicação
+                        </label>
+
+                        <textarea id="resumo"
+                                  rows="4"
+                                  maxlength="300"
+                                  placeholder="Escreva uma breve descrição do artigo..."></textarea>
+
+                        <small id="resumo-contador">
+                            0/300 caracteres
+                        </small>
+
+                    </div>
+
+                    <!-- IMAGEM DE CAPA -->
+
+                    <div class="editor-field">
+
+                        <label for="imagem-capa">
+                            Imagem de capa
+                        </label>
+
+                        <label class="upload-area"
+                               for="imagem-capa">
+
+                            <i class="fa-regular fa-image"></i>
+
+                            <strong>
+                                Selecionar imagem de capa
+                            </strong>
+
+                            <span>
+                                JPG, PNG ou WEBP — até 5 MB
+                            </span>
+
+                        </label>
+
+                        <input type="file"
+                               id="imagem-capa"
+                               accept="image/jpeg,image/png,image/webp"
+                               class="file-input">
+
+                        <div id="imagem-preview-box"
+                             class="imagem-preview-box"
+                             hidden>
+
+                            <img id="imagem-preview"
+                                 alt="Prévia da imagem de capa">
+
+                            <button type="button"
+                                    id="remover-imagem"
+                                    class="remove-image">
+
+                                <i class="fa-solid fa-trash"></i>
+
+                                Remover imagem
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EDITOR DE TEXTO -->
+
+                    <div class="editor-field">
+
+                        <label id="conteudo-label">
+                            Conteúdo do artigo
+                        </label>
+
+                        <div id="quill-editor"></div>
+
+                        <small id="palavras-contador">
+                            0 palavras
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <!-- MENSAGENS -->
+
+                <div id="editor-message"
+                     class="login-message"
+                     role="status"
+                     aria-live="polite"
+                     hidden>
+                </div>
+
+                <!-- BOTÕES -->
+
+                <div class="editor-actions">
+
+                    <button type="button"
+                            class="editor-button-outline"
+                            id="visualizar-artigo">
+
+                        <i class="fa-regular fa-eye"></i>
+
+                        Prévia
+
+                    </button>
+
+                    <button type="button"
+                            class="editor-button-outline"
+                            id="salvar-rascunho">
+
+                        <i class="fa-regular fa-floppy-disk"></i>
+
+                        Salvar rascunho
+
+                    </button>
+
+                    <button type="submit"
+                            class="admin-button"
+                            id="publicar-artigo">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Publicar artigo
+
+                    </button>
+
+                </div>
+
+            </form>
+
+            <footer class="dashboard-footer">
+
+                Costa e Matos Advogados —
+                Sistema de gerenciamento de conteúdo.
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL DE PRÉVIA -->
+
+    <dialog id="preview-modal" class="preview-modal">
+
+        <div class="preview-topbar">
+
+            <span class="admin-tag">
+                PRÉVIA DA PUBLICAÇÃO
+            </span>
+
+            <button type="button"
+                    id="fechar-preview"
+                    aria-label="Fechar prévia">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <article class="preview-article">
+
+            <span id="preview-categoria"
+                  class="admin-tag">
+            </span>
+
+            <h1 id="preview-titulo"></h1>
+
+            <p id="preview-autor"></p>
+
+            <img id="preview-capa"
+                 alt="Imagem de capa"
+                 hidden>
+
+            <p id="preview-resumo"></p>
+
+            <div id="preview-conteudo"></div>
+
+        </article>
+
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/editor.js"></script>
+
+</body>
+
+</html>

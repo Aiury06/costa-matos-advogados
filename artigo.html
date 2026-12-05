@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Costa Matos Advogados - Escritório de advocacia em Brasília-DF com atuação em todo o território nacional.">
+
+    <!-- SEO - ARTIGOS JURÍDICOS -->
+
+<title>Artigo Jurídico | Costa e Matos Advogados</title>
+
+<meta name="description" content="Artigos e informações jurídicas produzidos pelos profissionais da Costa e Matos Advogados.">
+
+<meta name="author" content="Costa e Matos Advogados">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#1c130f">
+
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/artigos.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+          <link rel="icon"
+           type="image/png"
+           href="assets/images/icone.png">
+</head>
+
+<body class="tema-marrom">
+
+    <!-- BARRA SUPERIOR -->
+<div class="top-bar" id="top-bar">
+    <div class="container top-bar-container">
+
+        <div class="top-bar-location">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Brasília/DF • Atendimento em todo o Brasil</span>
+        </div>
+
+        <div class="top-bar-right">
+            <span>
+                <i class="fa-solid fa-scale-balanced"></i>
+                Advocacia especializada
+            </span>
+
+            <a href="https://wa.me/5561992077227"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                (61) 99409-2325
+            </a>
+        </div>
+
+    </div>
+</div>
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container header-container">
+
+            <a href="#inicio" class="logo">
+                <img src="assets/images/logo.png"
+                     alt="Costa Matos Advogados">
+            </a>
+
+            <nav class="nav" id="nav">
+
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#escritorio">O Escritório</a>
+                <a href="index.html#servicos">Serviços</a>
+                <a href="index.html#equipe">Equipe</a>
+                <a href="index.html#depoimentos">Depoimentos</a>
+                <a href="index.html#videos">Vídeos</a>
+                <a href="index.html#blog">Blog</a>
+
+                <a href="https://wa.me/5561992077227?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+   class="btn-primary"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+    Fale com um Advogado
+</a>
+
+            </nav>
+
+            <button class="menu-mobile"
+                    id="menu-mobile"
+                    aria-label="Abrir menu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+<!-- PÁGINA INDIVIDUAL DO ARTIGO -->
+
+<main class="artigo-page">
+
+    <div class="container">
+
+        <a href="blog.html#artigos"
+           class="artigo-voltar">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Voltar ao blog
+
+        </a>
+
+        <!-- CARREGAMENTO -->
+
+        <div id="artigo-loading"
+             class="artigos-loading"
+             role="status">
+
+            Carregando artigo...
+
+        </div>
+
+        <!-- ERRO -->
+
+        <div id="artigo-erro"
+             class="artigos-loading"
+             role="alert"
+             hidden>
+
+            <h2>Artigo indisponível.</h2>
+
+            <p>
+                Esta publicação não foi encontrada
+                ou não está disponível no momento.
+            </p>
+
+            <a href="blog.html" class="artigo-card-link">
+                Retornar ao blog
+            </a>
+
+        </div>
+
+        <!-- ARTIGO -->
+
+        <article id="artigo-publicacao"
+                 class="artigo-publicacao"
+                 hidden>
+
+            <header class="artigo-publicacao-header">
+
+                <span id="artigo-categoria"
+                      class="section-tag">
+                </span>
+
+                <h1 id="artigo-titulo"></h1>
+
+                <p id="artigo-resumo"
+                   class="artigo-resumo">
+                </p>
+
+                <div class="artigo-meta">
+
+                    <span>
+
+                        <i class="fa-regular fa-calendar"></i>
+
+                        <time id="artigo-data"></time>
+
+                    </span>
+
+                    <span>
+
+                        <i class="fa-regular fa-user"></i>
+
+                        Costa e Matos Advogados
+
+                    </span>
+
+                </div>
+
+            </header>
+
+            <!-- IMAGEM DE CAPA -->
+
+            <div class="artigo-capa">
+
+                <img id="artigo-imagem"
+                     alt="Capa ilustrativa do artigo">
+
+            </div>
+
+            <!-- CONTEÚDO -->
+
+            <div id="artigo-conteudo"
+                 class="artigo-conteudo">
+            </div>
+
+            <!-- COMPARTILHAMENTO -->
+
+            <div class="artigo-compartilhamento">
+
+                <span>Compartilhe este artigo</span>
+
+                <div class="artigo-social">
+
+                    <a id="compartilhar-whatsapp"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Compartilhar pelo WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                    <button id="copiar-link"
+                            type="button"
+                            aria-label="Copiar link do artigo">
+
+                        <i class="fa-solid fa-link"></i>
+
+                    </button>
+
+                </div>
+
+                <span id="compartilhar-feedback"
+                      role="status">
+                </span>
+
+            </div>
+
+            <!-- AVISO JURÍDICO -->
+
+            <div class="artigo-aviso">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <p>
+                    Este conteúdo possui caráter
+                    informativo e não substitui
+                    a orientação jurídica individualizada.
+                </p>
+
+            </div>
+
+            <!-- CONTATO -->
+
+            <div class="artigo-contato">
+
+                <span class="section-tag">
+                    ORIENTAÇÃO JURÍDICA
+                </span>
+
+                <h2>
+                    Precisa de orientação jurídica?
+                </h2>
+
+                <p>
+                    Conheça nossos serviços e converse
+                    com nossa equipe.
+                </p>
+
+                <a href="index.html#contato"
+                   class="btn-primary">
+
+                    Fale com um advogado
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- ARTIGOS RELACIONADOS -->
+
+        <section id="artigos-relacionados"
+                 class="artigos-relacionados"
+                 hidden>
+
+            <span class="section-tag">
+                CONTINUE SUA LEITURA
+            </span>
+
+            <h2>Artigos relacionados.</h2>
+
+            <div class="artigos-grid"
+                 id="relacionados-grid">
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5561992077227?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+       class="whatsapp"
+       aria-label="Fale conosco pelo WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <script src="src/js/script.js"></script>
+    
+    <!-- SUPABASE -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="admin/js/supabase.js"></script>
+
+<!-- PROTEÇÃO DO CONTEÚDO HTML -->
+
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+
+<!-- ARTIGO INDIVIDUAL -->
+
+<script src="src/js/artigo.js"></script>
+
+
+</body>
+</html>

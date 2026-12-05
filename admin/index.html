@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Área Administrativa | Costa e Matos Advogados</title>
+
+    <link rel="icon" href="../assets/images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <meta name="robots" content="noindex, nofollow">
+
+</head>
+
+<body class="login-page">
+
+    <main class="login-wrapper">
+
+        <div class="login-card">
+
+            <div class="login-brand">
+
+                <img src="../assets/images/logo.png"
+                     alt="Costa e Matos Advogados">
+
+            </div>
+
+            <div class="login-header">
+
+                <span class="admin-tag">
+                    PAINEL ADMINISTRATIVO
+                </span>
+
+                <h1>Área administrativa.</h1>
+
+                <p>
+                    Acesse o painel de gerenciamento
+                    de conteúdo do escritório.
+                </p>
+
+            </div>
+
+            <form id="login-form">
+
+                <div class="admin-form-group">
+
+                    <label for="email">E-mail</label>
+
+                    <div class="admin-input">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Digite seu e-mail"
+                            autocomplete="username"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <div class="admin-form-group">
+
+                    <label for="senha">Senha</label>
+
+                    <div class="admin-input">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Digite sua senha"
+                            autocomplete="current-password"
+                            required>
+
+                        <button
+                            type="button"
+                            id="toggle-password"
+                            aria-label="Mostrar senha"
+                            aria-pressed="false">
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="login-message"
+                     class="login-message"
+                     role="status"
+                     aria-live="polite"
+                     hidden>
+                </div>
+
+                <button
+                    type="submit"
+                    class="admin-button"
+                    id="login-button">
+
+                    Acessar painel
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+            <a href="../index.html" class="login-back">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Voltar ao site institucional
+
+            </a>
+
+        </div>
+
+        <div class="login-security">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            Ambiente restrito a usuários autorizados
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

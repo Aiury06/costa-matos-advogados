@@ -316,7 +316,7 @@ if (contactForm) {
         const mensagem = document.getElementById("mensagem").value.trim();
 
         // Número da Costa e Matos
-        const numeroWhatsApp = "5561994092325";
+        const numeroWhatsApp = "5561992077227";
 
         // Monta a mensagem
         const texto = `Olá, vim pelo site da Costa e Matos Advogados e gostaria de atendimento.
@@ -385,37 +385,37 @@ if (topBar) {
     /* VÍDEOS CADASTRADOS */
 
     const reels = [
-        {
-            titulo: "Conteúdo jurídico",
-            imagem: "assets/images/escritorio.jpeg",
-            link: "https://www.instagram.com/reel/DfF4lIbhiz-/"
-        },
-        {
-            titulo: "Informação jurídica",
-            imagem: "assets/images/advogada.jpeg",
-            link: "https://www.instagram.com/reel/DfEqOO9BqFA/"
-        },
-        {
-            titulo: "Orientação jurídica",
-            imagem: "assets/images/advogado.jpeg",
-            link: "https://www.instagram.com/reel/DfDW6G6B6Qn/"
-        },
-        {
-            titulo: "Conheça seus direitos",
-            imagem: "assets/images/escritorio.jpeg",
-            link: "https://www.instagram.com/reel/De83hDoBmnp/"
-        },
-        {
-            titulo: "Direito e informação",
-            imagem: "assets/images/advogada.jpeg",
-            link: "https://www.instagram.com/reel/DdQ1PAAhIUm/"
-        },
-        {
-            titulo: "Conteúdo do escritório",
-            imagem: "assets/images/advogado.jpeg",
-            link: "https://www.instagram.com/reel/Db6l_f2BgXL/"
-        }
-    ];
+    {
+        titulo: "Conteúdo jurídico",
+        imagem: "assets/images/camila-notebook.webp",
+        link: "https://www.instagram.com/reel/DfF4lIbhiz-/"
+    },
+    {
+        titulo: "Informação jurídica",
+        imagem: "assets/images/marcio-terno-azul.webp",
+        link: "https://www.instagram.com/reel/DfEqOO9BqFA/"
+    },
+    {
+        titulo: "Orientação jurídica",
+        imagem: "assets/images/camila-atendimento.webp",
+        link: "https://www.instagram.com/reel/DfDW6G6B6Qn/"
+    },
+    {
+        titulo: "Conheça seus direitos",
+        imagem: "assets/images/marcio-externo.webp",
+        link: "https://www.instagram.com/reel/De83hDoBmnp/"
+    },
+    {
+        titulo: "Direito e informação",
+        imagem: "assets/images/camila-telefone.webp",
+        link: "https://www.instagram.com/reel/DdQ1PAAhIUm/"
+    },
+    {
+        titulo: "Conteúdo do escritório",
+        imagem: "assets/images/camila-escritorio.webp",
+        link: "https://www.instagram.com/reel/Db6l_f2BgXL/"
+    }
+];
 
     if (!reels.length) return;
 

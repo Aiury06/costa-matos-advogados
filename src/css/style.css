@@ -1,7 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
-
 :root {
 
 --navy: #0b1724;
@@ -6962,4 +6958,580 @@ body.tema-marrom .blog-grid-full .blog-card h3 a {
 .blog .blog-featured:hover img,
 .blog .blog-card:hover img {
     transform: scale(1.04);
+}
+/* GOOGLE AVALIAÇÕES */
+
+.reviews-google {
+
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+
+}
+
+.reviews-google-btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 16px 25px;
+
+    background: transparent;
+    border: 1px solid #b89a62;
+
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: all .3s ease;
+
+}
+
+.reviews-google-btn:hover {
+
+    background: #b89a62;
+    color: #1c130f;
+
+}
+
+.reviews-google-btn i {
+
+    font-size: 16px;
+
+}
+
+@media (max-width: 600px) {
+
+    .reviews-google-btn {
+
+        font-size: 12px;
+        padding: 14px 18px;
+
+    }
+
+}
+/* AJUSTES DOS DEPOIMENTOS REAIS */
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+.review-user {
+    align-items: center;
+}
+
+.review-avatar {
+    flex-shrink: 0;
+}
+
+.review-person {
+    flex: 1;
+    min-width: 0;
+}
+
+.review-person strong {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+}
+
+.google-g {
+    flex-shrink: 0;
+}
+
+.review-text {
+    flex: 1;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    display: block;
+    max-height: none;
+    line-clamp: unset;
+    -webkit-line-clamp: unset;
+}
+
+.review-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.reviews-track {
+    align-items: stretch;
+}
+/* CONTRASTE DOS NOMES NOS DEPOIMENTOS */
+
+body.tema-marrom .review-person strong {
+    color: #f3e8d8 !important;
+    font-weight: 700;
+}
+
+body.tema-marrom .review-person span {
+    color: #bcae9f !important;
+}
+/* TEMA MARROM - NOSSO PROPÓSITO */
+
+body.tema-marrom .about-closing {
+    background: #302019 !important;
+}
+/* ESCRITÓRIO - AJUSTES DO ATENDIMENTO JURÍDICO */
+
+body.tema-marrom .office-contact p {
+    font-size: 17px !important;
+    line-height: 1.8;
+}
+
+body.tema-marrom .office-contact .area-cta-button {
+    font-size: 14px !important;
+    min-height: 70px;
+    min-width: 290px;
+    padding: 22px 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    box-sizing: border-box;
+}
+
+body.tema-marrom .office-contact .area-cta-button i {
+    font-size: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body.tema-marrom .office-contact p {
+        font-size: 16px !important;
+    }
+
+    body.tema-marrom .office-contact .area-cta-button {
+        min-width: 0;
+        max-width: 100%;
+        min-height: 60px;
+        padding: 18px 24px;
+    }
+
+}
+/* ========================================
+   TEMA MARROM - HERO DAS ÁREAS
+======================================== */
+
+body.tema-marrom .area-hero {
+    background: linear-gradient(
+        135deg,
+        #1c130f 0%,
+        #302019 100%
+    ) !important;
+}
+
+/* DESCRIÇÃO */
+
+body.tema-marrom .area-hero-description p {
+    color: #e1d3c3 !important;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* BOTÃO */
+
+body.tema-marrom .area-hero .area-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    background: #b89a62 !important;
+    color: #1c130f !important;
+
+    padding: 18px 28px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border: 1px solid #b89a62;
+    text-decoration: none;
+
+    transition: all .3s ease;
+}
+
+body.tema-marrom .area-hero .area-btn i {
+    color: inherit !important;
+    font-size: 15px;
+}
+
+body.tema-marrom .area-hero .area-btn:hover {
+    background: #d7b77b !important;
+    border-color: #d7b77b;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body.tema-marrom .area-hero-description p {
+        font-size: 16px;
+    }
+
+    body.tema-marrom .area-hero .area-btn {
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 16px 22px;
+        font-size: 12px;
+    }
+
+}
+/* OCULTAR MENU MOBILE NO DESKTOP */
+
+@media (min-width: 1025px) {
+
+    body.tema-marrom #menu-mobile {
+        display: none !important;
+    }
+
+}
+/* ========================================
+   ÁREAS DE ATUAÇÃO - AJUSTES DO CTA
+======================================== */
+
+/* PARÁGRAFO */
+
+body.tema-marrom .area-cta p {
+    font-size: 17px !important;
+    line-height: 1.8;
+    color: #1c130f !important;
+}
+
+/* BOTÃO WHATSAPP */
+
+body.tema-marrom .area-cta .area-cta-button {
+    font-size: 14px !important;
+    min-height: 70px;
+    min-width: 290px;
+    padding: 22px 32px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    box-sizing: border-box;
+}
+
+/* ÍCONE WHATSAPP */
+
+body.tema-marrom .area-cta .area-cta-button i {
+    font-size: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body.tema-marrom .area-cta p {
+        font-size: 16px !important;
+    }
+
+    body.tema-marrom .area-cta .area-cta-button {
+        min-width: 0;
+        max-width: 100%;
+        min-height: 60px;
+        padding: 18px 24px;
+    }
+
+}
+/* ========================================
+   TEMA MARROM - PÁGINAS DOS ADVOGADOS
+======================================== */
+
+/* HERO */
+
+body.tema-marrom .lawyer-hero {
+    background: linear-gradient(
+        135deg,
+        #1c130f,
+        #302019
+    ) !important;
+}
+
+body.tema-marrom .lawyer-hero h1 {
+    color: #f3e8d8 !important;
+}
+
+body.tema-marrom .lawyer-label {
+    color: #b89a62 !important;
+}
+
+body.tema-marrom .lawyer-specialties {
+    color: #d7b77b !important;
+}
+
+body.tema-marrom .lawyer-oab,
+body.tema-marrom .lawyer-introduction {
+    color: #e1d3c3 !important;
+}
+
+/* BREADCRUMB */
+
+body.tema-marrom .lawyer-hero .area-breadcrumb a,
+body.tema-marrom .lawyer-hero .area-breadcrumb span {
+    color: #e1d3c3 !important;
+}
+
+/* TRAJETÓRIA PROFISSIONAL */
+
+body.tema-marrom .lawyer-about {
+    background: #302019 !important;
+}
+
+/* ÁREAS DE ATUAÇÃO */
+
+body.tema-marrom .lawyer-practice {
+    background: #1c130f !important;
+}
+
+body.tema-marrom .lawyer-practice-card {
+    background: #302019 !important;
+    border-color: rgba(184, 154, 98, 0.25) !important;
+}
+
+/* ATUAÇÃO INTEGRADA */
+
+body.tema-marrom .lawyer-integrated {
+    background: #302019 !important;
+}
+
+/* FRASE DO ADVOGADO */
+
+body.tema-marrom .lawyer-quote {
+    background: #1c130f !important;
+}
+
+/* TÍTULOS */
+
+body.tema-marrom .lawyer-about h2,
+body.tema-marrom .lawyer-practice h2,
+body.tema-marrom .lawyer-practice h3,
+body.tema-marrom .lawyer-integrated h2,
+body.tema-marrom .lawyer-quote blockquote {
+    color: #f3e8d8 !important;
+}
+
+/* PARÁGRAFOS */
+
+body.tema-marrom .lawyer-about p,
+body.tema-marrom .lawyer-practice p,
+body.tema-marrom .lawyer-integrated p,
+body.tema-marrom .lawyer-quote-author span {
+    color: #e1d3c3 !important;
+}
+
+/* DETALHES DOURADOS */
+
+body.tema-marrom .lawyer-practice-card i,
+body.tema-marrom .lawyer-practice-card a,
+body.tema-marrom .lawyer-practice-number,
+body.tema-marrom .lawyer-quote i,
+body.tema-marrom .lawyer-quote-author strong {
+    color: #d7b77b !important;
+}
+/* ========================================
+   ESCRITÓRIO - FOTOGRAFIAS INSTITUCIONAIS
+======================================== */
+
+body.tema-marrom .office-hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 80px;
+    text-align: left;
+}
+
+.office-hero-text {
+    min-width: 0;
+}
+
+.office-hero-photo {
+    position: relative;
+    width: 100%;
+}
+
+.office-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+/* Detalhe dourado */
+
+.office-hero-photo::after {
+    content: "";
+    position: absolute;
+    inset: 12px -12px -12px 12px;
+    border: 1px solid #b89a62;
+    pointer-events: none;
+}
+
+/* NOSSO PROPÓSITO */
+
+body.tema-marrom .office-purpose-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 70px;
+    background: #302019;
+    padding: 60px;
+}
+
+.office-purpose-photo img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.office-purpose-content {
+    min-width: 0;
+}
+
+.office-purpose-content .about-closing-title {
+    margin-bottom: 30px;
+}
+
+.office-purpose-content .about-closing-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #e1d3c3;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    body.tema-marrom .office-hero-grid,
+    body.tema-marrom .office-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    body.tema-marrom .office-purpose-grid {
+        padding: 35px;
+    }
+
+    .office-hero-photo img,
+    .office-purpose-photo img {
+        height: 450px;
+    }
+
+    .office-purpose-photo {
+        order: 2;
+    }
+}
+
+@media (max-width: 600px) {
+
+    body.tema-marrom .office-purpose-grid {
+        padding: 25px;
+    }
+
+    .office-hero-photo img,
+    .office-purpose-photo img {
+        height: 350px;
+    }
+
+    .office-hero-photo::after {
+        inset: 6px -6px -6px 6px;
+    }
+
+    .office-purpose-content .about-closing-text p {
+        font-size: 15px;
+    }
+}
+/* ========================================
+   ADVOGADOS - FOTOGRAFIAS INSTITUCIONAIS
+======================================== */
+
+.lawyer-extra-photo {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin-top: 35px;
+}
+
+.lawyer-extra-photo img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+/* Moldura dourada */
+
+.lawyer-extra-photo::after {
+    content: "";
+    position: absolute;
+    inset: 10px -10px -10px 10px;
+    border: 1px solid #b89a62;
+    pointer-events: none;
+}
+
+/* Fotografia do lado direito */
+
+.lawyer-photo-right {
+    margin-left: auto;
+}
+
+.lawyer-photo-right img {
+    height: 440px;
+    object-position: center 20%;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .lawyer-extra-photo {
+        max-width: 100%;
+        margin-top: 25px;
+        margin-bottom: 20px;
+    }
+
+    .lawyer-extra-photo img,
+    .lawyer-photo-right img {
+        height: 380px;
+    }
+
+    .lawyer-extra-photo::after {
+        inset: 6px -6px -6px 6px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .lawyer-extra-photo img,
+    .lawyer-photo-right img {
+        height: 320px;
+    }
+}
+/* Centralização da trajetória profissional */
+
+@media (min-width: 901px) {
+    body.tema-marrom .lawyer-about-grid {
+        align-items: center;
+    }
+
+    body.tema-marrom .lawyer-about-text {
+        align-self: center;
+    }
 }

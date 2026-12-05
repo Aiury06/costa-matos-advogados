@@ -1,0 +1,722 @@
+
+/* ==========================================
+   COSTA E MATOS ADVOGADOS
+   EDITOR DE PUBLICAÇÕES
+   ========================================== */
+
+.editor-page {
+    min-height: 100vh;
+    background: var(--brown-main);
+}
+
+/* CABEÇALHO */
+
+.editor-topbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 20px 5%;
+
+    background: var(--brown-secondary);
+    border-bottom: 1px solid var(--border);
+
+}
+
+.editor-topbar img {
+    width: 150px;
+    height: auto;
+}
+
+.editor-back {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--gold-light);
+
+    font-size: 12px;
+    text-decoration: none;
+
+}
+
+.editor-back:hover {
+    color: var(--off-white);
+}
+
+/* CONTAINER */
+
+.editor-container {
+
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 0 auto;
+    padding: 45px 25px;
+
+}
+
+.editor-heading {
+    margin-bottom: 35px;
+}
+
+.editor-heading h1 {
+
+    font-family: var(--font-title);
+    font-size: 48px;
+    font-weight: 500;
+
+    color: var(--off-white);
+
+    margin: 12px 0;
+
+}
+
+.editor-heading p {
+
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+
+}
+
+/* CARD PRINCIPAL */
+
+.editor-card {
+
+    padding: 35px;
+
+    background: var(--brown-secondary);
+    border: 1px solid var(--border);
+
+}
+
+/* CAMPOS */
+
+.editor-field {
+    margin-bottom: 28px;
+}
+
+.editor-field:last-child {
+    margin-bottom: 0;
+}
+
+.editor-field > label {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--off-white);
+
+}
+
+.editor-field input,
+.editor-field select,
+.editor-field textarea {
+
+    width: 100%;
+
+    padding: 15px 16px;
+
+    background: var(--brown-main);
+
+    border: 1px solid var(--border);
+    outline: none;
+
+    color: var(--off-white);
+
+    font-family: var(--font-body);
+    font-size: 13px;
+
+    transition: border-color .25s ease;
+
+}
+
+.editor-field input:focus,
+.editor-field select:focus,
+.editor-field textarea:focus {
+
+    border-color: var(--gold-light);
+
+}
+
+.editor-field input::placeholder,
+.editor-field textarea::placeholder {
+
+    color: var(--muted);
+
+}
+
+.editor-field input[readonly] {
+
+    color: var(--muted);
+    cursor: default;
+
+}
+
+.editor-field textarea {
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.editor-field small {
+
+    display: block;
+
+    margin-top: 10px;
+
+    color: var(--muted);
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+
+}
+
+#titulo {
+
+    font-family: var(--font-title);
+    font-size: 30px;
+    font-weight: 500;
+
+}
+
+.editor-row {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+}
+
+/* ==========================================
+   UPLOAD DE IMAGEM
+   ========================================== */
+
+.editor-field .upload-area {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    min-height: 180px;
+    padding: 30px;
+
+    background: var(--brown-main);
+
+    border: 1px dashed var(--gold);
+
+    cursor: pointer;
+    text-align: center;
+
+    transition: .3s ease;
+
+}
+
+.upload-area:hover {
+
+    background: var(--brown-card);
+
+}
+
+.upload-area i {
+
+    font-size: 35px;
+    color: var(--gold-light);
+
+}
+
+.upload-area strong {
+
+    font-size: 13px;
+    color: var(--off-white);
+
+}
+
+.upload-area span {
+
+    font-size: 11px;
+    color: var(--muted);
+
+}
+
+.file-input {
+
+    position: absolute;
+    width: 1px !important;
+    height: 1px;
+    padding: 0 !important;
+    overflow: hidden;
+    clip-path: inset(50%);
+
+}
+
+.editor-field:focus-within .upload-area {
+    outline: 1px solid var(--gold-light);
+}
+
+.imagem-preview-box {
+
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+
+}
+
+.imagem-preview-box img {
+
+    width: 100%;
+    max-height: 380px;
+
+    object-fit: contain;
+
+    background: var(--brown-main);
+    border: 1px solid var(--border);
+
+}
+
+.remove-image {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 15px;
+
+    color: #ffb4a9;
+    background: transparent;
+
+    border: 1px solid rgba(255, 100, 100, .3);
+
+    font-size: 11px;
+
+}
+
+/* ==========================================
+   EDITOR QUILL
+   ========================================== */
+
+.ql-toolbar.ql-snow {
+
+    padding: 15px;
+
+    background: var(--brown-card);
+
+    border: 1px solid var(--border);
+
+}
+
+.ql-container.ql-snow {
+
+    min-height: 350px;
+
+    background: var(--brown-main);
+
+    border: 1px solid var(--border);
+
+    font-family: var(--font-body);
+    font-size: 14px;
+
+}
+
+.ql-editor {
+
+    min-height: 350px;
+    padding: 25px;
+
+    color: var(--text);
+    line-height: 1.9;
+
+}
+
+.ql-editor.ql-blank::before {
+
+    color: var(--muted);
+    font-style: normal;
+
+}
+
+.ql-snow .ql-stroke {
+    stroke: var(--gold-light);
+}
+
+.ql-snow .ql-fill {
+    fill: var(--gold-light);
+}
+
+.ql-snow .ql-picker {
+    color: var(--gold-light);
+}
+
+.ql-snow .ql-picker-options {
+
+    background: var(--brown-secondary);
+    border-color: var(--border) !important;
+
+}
+
+.ql-snow .ql-picker.ql-expanded .ql-picker-label {
+
+    border-color: var(--gold) !important;
+
+}
+
+.ql-snow .ql-toolbar button:hover,
+.ql-snow.ql-toolbar button:hover,
+.ql-snow.ql-toolbar button.ql-active {
+
+    background: var(--brown-main);
+
+}
+
+.ql-snow.ql-toolbar button:hover .ql-stroke,
+.ql-snow.ql-toolbar button.ql-active .ql-stroke {
+
+    stroke: var(--off-white);
+
+}
+
+.ql-snow.ql-toolbar button:hover .ql-fill,
+.ql-snow.ql-toolbar button.ql-active .ql-fill {
+
+    fill: var(--off-white);
+
+}
+
+.ql-editor h2,
+.ql-editor h3 {
+
+    font-family: var(--font-title);
+    font-weight: 600;
+
+    color: var(--off-white);
+
+}
+
+.ql-editor a {
+    color: var(--gold-light);
+}
+
+.ql-editor blockquote {
+
+    border-left-color: var(--gold) !important;
+
+}
+
+.ql-snow .ql-tooltip {
+
+    background: var(--brown-secondary);
+
+    color: var(--text);
+
+    border-color: var(--border);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.3);
+
+}
+
+.ql-snow .ql-tooltip input[type="text"] {
+
+    background: var(--brown-main);
+    color: var(--off-white);
+    border-color: var(--border);
+
+}
+
+.ql-snow .ql-tooltip a {
+
+    color: var(--gold-light);
+
+}
+
+/* ==========================================
+   BOTÕES
+   ========================================== */
+
+.editor-actions {
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 25px;
+
+}
+
+.editor-actions .admin-button {
+    width: auto;
+}
+
+.editor-button-outline {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 16px 22px;
+
+    background: transparent;
+    border: 1px solid var(--gold);
+
+    color: var(--gold-light);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: .25s ease;
+
+}
+
+.editor-button-outline:hover {
+
+    background: var(--brown-card);
+
+}
+
+.editor-button-outline:disabled {
+
+    opacity: .5;
+    cursor: wait;
+
+}
+
+#editor-message {
+    margin-top: 25px;
+}
+
+/* ==========================================
+   MODAL DE PRÉVIA
+   ========================================== */
+
+.preview-modal {
+
+    width: min(900px, 94vw);
+    max-height: 90vh;
+
+    margin: auto;
+
+    padding: 0;
+
+    background: var(--brown-secondary);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+
+    overflow-y: auto;
+
+}
+
+.preview-modal::backdrop {
+
+    background: rgba(0, 0, 0, .8);
+
+}
+
+.preview-topbar {
+
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 25px;
+
+    background: var(--brown-main);
+    border-bottom: 1px solid var(--border);
+
+    z-index: 10;
+
+}
+
+.preview-topbar button {
+
+    background: transparent;
+    border: none;
+
+    color: var(--gold-light);
+    font-size: 22px;
+
+}
+
+.preview-article {
+    padding: 40px;
+}
+
+.preview-article h1 {
+
+    font-family: var(--font-title);
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    color: var(--off-white);
+
+    margin: 15px 0;
+
+}
+
+#preview-autor {
+
+    font-size: 12px;
+    color: var(--muted);
+
+    margin-bottom: 25px;
+
+}
+
+#preview-capa {
+
+    width: 100%;
+    max-height: 450px;
+
+    object-fit: contain;
+
+    margin-bottom: 25px;
+
+}
+
+#preview-resumo {
+
+    color: var(--gold-light);
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+}
+
+#preview-conteudo {
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+
+}
+
+#preview-conteudo p {
+    margin-bottom: 18px;
+}
+
+#preview-conteudo h2,
+#preview-conteudo h3 {
+
+    font-family: var(--font-title);
+    color: var(--off-white);
+
+    margin: 25px 0 15px;
+
+}
+
+#preview-conteudo h2 {
+    font-size: 32px;
+}
+
+#preview-conteudo h3 {
+    font-size: 26px;
+}
+
+#preview-conteudo ul,
+#preview-conteudo ol {
+
+    padding-left: 25px;
+    margin-bottom: 20px;
+
+}
+
+#preview-conteudo blockquote {
+
+    border-left: 3px solid var(--gold);
+
+    padding-left: 20px;
+    margin: 20px 0;
+
+}
+
+#preview-conteudo a {
+    color: var(--gold-light);
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    .editor-topbar {
+        padding: 18px 15px;
+    }
+
+    .editor-topbar img {
+        width: 110px;
+    }
+
+    .editor-back {
+        font-size: 10px;
+    }
+
+    .editor-container {
+        padding: 30px 15px;
+    }
+
+    .editor-heading h1 {
+        font-size: 36px;
+    }
+
+    .editor-card {
+        padding: 20px 15px;
+    }
+
+    .editor-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .editor-field input,
+    .editor-field select,
+    .editor-field textarea {
+        font-size: 16px;
+    }
+
+    #titulo {
+        font-size: 25px;
+    }
+
+    .ql-editor {
+        padding: 15px;
+    }
+
+    .editor-actions {
+        flex-direction: column;
+    }
+
+    .editor-actions button {
+        width: 100% !important;
+    }
+
+    .preview-article {
+        padding: 25px 20px;
+    }
+
+    .preview-article h1 {
+        font-size: 34px;
+    }
+
+}

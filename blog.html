@@ -10,9 +10,41 @@
     <meta name="description"
           content="Costa Matos Advogados - Escritório de advocacia em Brasília-DF com atuação em todo o território nacional.">
 
-    <title>Costa Matos Advogados | Brasília - DF</title>
+    <!-- SEO - BLOG JURÍDICO -->
+
+<title>Blog Jurídico e Notícias | Costa e Matos Advogados</title>
+
+<meta name="description" content="Acompanhe artigos jurídicos produzidos por nossos advogados, notícias, atualizações legislativas e informações sobre seus direitos.">
+
+<meta name="author" content="Costa e Matos Advogados">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#1c130f">
+
+<!-- URL CANÔNICA -->
+<link rel="canonical" href="https://www.costamatosadv.com.br/blog.html">
+
+<!-- OPEN GRAPH -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Costa e Matos Advogados">
+<meta property="og:title" content="Blog Jurídico e Notícias | Costa e Matos Advogados">
+<meta property="og:description" content="Artigos jurídicos, notícias e atualizações legislativas produzidos ou selecionados por nosso escritório.">
+<meta property="og:url" content="https://www.costamatosadv.com.br/blog.html">
+<meta property="og:image" content="https://www.costamatosadv.com.br/assets/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Costa e Matos Advogados">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog Jurídico e Notícias | Costa e Matos Advogados">
+<meta name="twitter:description" content="Artigos jurídicos, notícias e atualizações legislativas produzidos ou selecionados por nosso escritório.">
+<meta name="twitter:image" content="https://www.costamatosadv.com.br/assets/images/og-image.png">
 
     <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/artigos.css">
 
     <!-- Ícones -->
     <link rel="stylesheet"
@@ -40,11 +72,11 @@
                 Advocacia especializada
             </span>
 
-            <a href="https://wa.me/5561994092325"
+            <a href="https://wa.me/5561992077227"
                target="_blank"
                rel="noopener noreferrer">
                 <i class="fa-brands fa-whatsapp"></i>
-                (61) 99409-2325
+                (61) 99207-7227
             </a>
         </div>
 
@@ -70,7 +102,7 @@
                 <a href="index.html#videos">Vídeos</a>
                 <a href="index.html#blog">Blog</a>
 
-                <a href="https://wa.me/5561994092325?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+                <a href="https://wa.me/5561992077227?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
    class="btn-primary"
    target="_blank"
    rel="noopener noreferrer">
@@ -185,6 +217,65 @@
             <p id="blog-results" class="blog-results"
                aria-live="polite"></p>
 
+
+<!-- ARTIGOS AUTORAIS DO ESCRITÓRIO -->
+
+<section class="artigos-escritorio" id="artigos">
+
+    <div class="container">
+
+        <div class="artigos-header">
+
+            <div>
+
+                <span class="section-tag">
+                    CONHECIMENTO E INFORMAÇÃO
+                </span>
+
+                <h2>
+                    Artigos do <span>escritório.</span>
+                </h2>
+
+            </div>
+
+            <div class="artigos-header-right">
+
+                <p>
+                    Conhecimento jurídico compartilhado
+                    por nossos especialistas para ajudar
+                    você a compreender seus direitos.
+                </p>
+
+                <a href="blog.html#artigos"
+                   class="artigos-all">
+
+                    Ver todos os artigos
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="artigos-grid"
+             id="artigos-grid"
+             data-limite="12">
+
+            <p class="artigos-loading" role="status">
+
+                Carregando artigos do escritório...
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
             <!-- LISTAGEM -->
 
             <div class="blog-grid blog-grid-full"
@@ -224,7 +315,7 @@
 </main>
 
     <!-- WHATSAPP FLUTUANTE -->
-    <a href="https://wa.me/5561994092325?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
+    <a href="https://wa.me/5561992077227?text=Olá%2C%20vim%20pelo%20site%20da%20Costa%20e%20Matos%20Advogados%20e%20gostaria%20de%20mais%20informações."
        class="whatsapp"
        aria-label="Fale conosco pelo WhatsApp">
 
@@ -233,8 +324,23 @@
     </a>
 
 
-    <script src="src/js/script.js"></script>
-    <script src="src/js/blog.js" defer></script>
+    <!-- JAVASCRIPT PRINCIPAL -->
+
+<script src="src/js/script.js"></script>
+
+<!-- NOTÍCIAS AUTOMATIZADAS -->
+
+<script src="src/js/blog.js" defer></script>
+
+<!-- SUPABASE -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="admin/js/supabase.js"></script>
+
+<!-- ARTIGOS AUTORAIS -->
+
+<script src="src/js/artigos.js"></script>
 
 </body>
 </html>

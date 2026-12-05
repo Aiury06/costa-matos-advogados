@@ -1,0 +1,23 @@
+# Configurações locais do VS Code
+.vscode/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Artigos estáticos (funcionalidade adiada)
+/artigos/
+
+# Gerador de artigos estáticos (funcionalidade futura)
+/scripts/gerar_artigos.py

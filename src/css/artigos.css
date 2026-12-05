@@ -1,0 +1,1168 @@
+
+/* ==========================================
+   COSTA E MATOS ADVOGADOS
+   ARTIGOS AUTORAIS
+   ========================================== */
+
+.artigos-escritorio {
+
+    padding: 100px 0;
+
+    background: #1c130f;
+
+    color: #f3e8d8;
+
+}
+
+/* CABEÇALHO */
+
+.artigos-header {
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    margin-bottom: 45px;
+
+}
+
+.artigos-header .section-tag {
+
+    color: #b89a62;
+
+}
+
+.artigos-header h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.15;
+
+    color: #f3e8d8;
+
+    margin-top: 15px;
+
+}
+
+.artigos-header h2 span {
+
+    color: #b89a62;
+
+}
+
+.artigos-header-right {
+
+    max-width: 400px;
+
+}
+
+.artigos-header-right p {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #e1d3c3;
+
+    margin-bottom: 15px;
+
+}
+
+.artigos-all {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+.artigos-all:hover {
+
+    color: #f3e8d8;
+
+}
+
+/* GRID */
+
+.artigos-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+}
+
+/* CARD */
+
+.artigo-card {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: #302019;
+
+    border: 1px solid rgba(184, 154, 98, .25);
+
+    overflow: hidden;
+
+    transition: transform .3s ease,
+                border-color .3s ease;
+
+}
+
+.artigo-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #b89a62;
+
+}
+
+/* IMAGEM */
+
+.artigo-card-image {
+
+    display: block;
+
+    position: relative;
+
+    height: 220px;
+
+    overflow: hidden;
+
+}
+
+.artigo-card-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+
+}
+
+.artigo-card:hover .artigo-card-image img {
+
+    transform: scale(1.04);
+
+}
+
+.artigo-card-category {
+
+    position: absolute;
+
+    left: 18px;
+    bottom: 18px;
+
+    padding: 8px 12px;
+
+    background: #b89a62;
+    color: #1c130f;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+}
+
+/* CONTEÚDO */
+
+.artigo-card-content {
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 25px;
+
+}
+
+.artigo-card-date {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #bcae9f;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+
+    margin-bottom: 12px;
+
+}
+
+.artigo-card-content h3,
+.artigo-card-content h3 a {
+
+    font-family: 'Cormorant Garamond', serif !important;
+
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    color: #f3e8d8;
+
+    text-transform: none !important;
+    letter-spacing: normal;
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+}
+
+.artigo-card-content h3 {
+
+    margin-bottom: 15px;
+
+}
+
+.artigo-card-content p {
+
+    color: #e1d3c3;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+    overflow-wrap: anywhere;
+
+}
+
+.artigo-card-link {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: auto;
+
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+.artigo-card-link:hover {
+
+    color: #f3e8d8;
+
+}
+
+/* ESTADOS DA LISTAGEM */
+
+.artigos-loading {
+
+    grid-column: 1 / -1;
+
+    padding: 35px;
+
+    border: 1px solid rgba(184, 154, 98, .25);
+
+    color: #e1d3c3;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 13px;
+
+    text-align: center;
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .artigos-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .artigos-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .artigos-escritorio {
+
+        padding: 65px 0;
+
+    }
+
+    .artigos-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .artigos-header h2 {
+
+        font-size: 36px;
+
+    }
+
+    .artigo-card-content h3,
+    .artigo-card-content h3 a {
+
+        font-size: 25px;
+
+    }
+
+    .artigo-card-image {
+
+        height: 200px;
+
+    }
+
+}
+
+/* ==========================================
+   PÁGINA INDIVIDUAL DO ARTIGO
+   ========================================== */
+
+.artigo-page {
+
+    padding: 80px 0 100px;
+
+    background: #1c130f;
+
+    color: #f3e8d8;
+
+}
+
+.artigo-page [hidden] {
+
+    display: none !important;
+
+}
+
+.artigo-voltar {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 45px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #b89a62;
+
+    text-decoration: none;
+
+}
+
+.artigo-voltar:hover {
+
+    color: #f3e8d8;
+
+}
+
+/* CABEÇALHO DO ARTIGO */
+
+.artigo-publicacao {
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+}
+
+.artigo-publicacao-header {
+
+    max-width: 850px;
+
+    margin: 0 auto 40px;
+
+}
+
+.artigo-publicacao-header .section-tag {
+
+    color: #b89a62;
+
+}
+
+.artigo-publicacao-header h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 500;
+    line-height: 1.1;
+
+    text-transform: none;
+    letter-spacing: normal;
+
+    color: #f3e8d8;
+
+    margin: 20px 0;
+
+    overflow-wrap: anywhere;
+
+}
+
+.artigo-resumo {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    color: #cdbdaf;
+
+    margin-bottom: 25px;
+
+}
+
+.artigo-meta {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    color: #b89a62;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+
+}
+
+.artigo-meta span {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+
+}
+
+/* CAPA */
+
+.artigo-capa {
+
+    width: 100%;
+
+    aspect-ratio: 16 / 8;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(184, 154, 98, .25);
+
+    margin-bottom: 50px;
+
+}
+
+.artigo-capa img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+/* CONTEÚDO DO ARTIGO */
+
+.artigo-conteudo {
+
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 16px;
+    line-height: 1.95;
+
+    color: #e1d3c3;
+
+    overflow-wrap: anywhere;
+
+}
+
+.artigo-conteudo p {
+
+    margin-bottom: 24px;
+
+    color: #e1d3c3;
+
+}
+
+.artigo-conteudo h2,
+.artigo-conteudo h3 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-weight: 500;
+
+    line-height: 1.2;
+
+    text-transform: none;
+
+    color: #d7b77b;
+
+    margin: 40px 0 20px;
+
+}
+
+.artigo-conteudo h2 {
+
+    font-size: 36px;
+
+}
+
+.artigo-conteudo h3 {
+
+    font-size: 28px;
+
+}
+
+.artigo-conteudo strong {
+
+    color: #f3e8d8;
+
+    font-weight: 700;
+
+}
+
+.artigo-conteudo ul,
+.artigo-conteudo ol {
+
+    padding-left: 28px;
+
+    margin: 20px 0 30px;
+
+}
+
+.artigo-conteudo ul {
+
+    list-style: disc;
+
+}
+
+.artigo-conteudo ol {
+
+    list-style: decimal;
+
+}
+
+.artigo-conteudo li {
+
+    margin-bottom: 10px;
+
+}
+
+.artigo-conteudo blockquote {
+
+    padding: 25px 30px;
+
+    margin: 35px 0;
+
+    background: #302019;
+
+    border-left: 3px solid #b89a62;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 26px;
+    font-style: italic;
+
+    color: #f3e8d8;
+
+}
+
+.artigo-conteudo a {
+
+    color: #d7b77b;
+
+    text-decoration: underline;
+
+}
+
+/* COMPARTILHAMENTO */
+
+.artigo-compartilhamento {
+
+    max-width: 800px;
+
+    margin: 50px auto 30px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid rgba(184, 154, 98, .25);
+
+    border-bottom: 1px solid rgba(184, 154, 98, .25);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 13px;
+
+}
+
+.artigo-social {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.artigo-social a,
+.artigo-social button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    background: transparent;
+
+    border: 1px solid #b89a62;
+
+    color: #d7b77b;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+
+}
+
+.artigo-social a:hover,
+.artigo-social button:hover {
+
+    background: #b89a62;
+
+    color: #1c130f;
+
+}
+
+#compartilhar-feedback {
+
+    flex-basis: 100%;
+
+    color: #d7b77b;
+
+    font-size: 12px;
+
+}
+
+#compartilhar-feedback:empty {
+
+    display: none;
+
+}
+
+/* AVISO JURÍDICO */
+
+.artigo-aviso {
+
+    max-width: 800px;
+
+    margin: 0 auto 45px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 15px;
+
+    color: #bcae9f;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+}
+
+.artigo-aviso i {
+
+    color: #b89a62;
+
+    margin-top: 4px;
+
+}
+
+/* CONTATO */
+
+.artigo-contato {
+
+    padding: 50px 30px;
+
+    background: #302019;
+
+    border: 1px solid rgba(184, 154, 98, .3);
+
+    text-align: center;
+
+}
+
+.artigo-contato h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 42px;
+    font-weight: 500;
+
+    color: #f3e8d8;
+
+    margin: 15px 0;
+
+}
+
+.artigo-contato p {
+
+    color: #e1d3c3;
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+
+}
+
+.artigo-contato .btn-primary {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+/* ARTIGOS RELACIONADOS */
+
+.artigos-relacionados {
+
+    padding-top: 80px;
+
+}
+
+.artigos-relacionados h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 42px;
+    font-weight: 500;
+
+    color: #f3e8d8;
+
+    margin: 15px 0 30px;
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .artigo-page {
+
+        padding: 45px 0 65px;
+
+    }
+
+    .artigo-resumo {
+
+        font-size: 14px;
+
+    }
+
+    .artigo-meta {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+
+    }
+
+    .artigo-capa {
+
+        aspect-ratio: 16 / 10;
+
+        margin-bottom: 30px;
+
+    }
+
+    .artigo-conteudo {
+
+        font-size: 14px;
+
+        line-height: 1.9;
+
+    }
+
+    .artigo-conteudo h2 {
+
+        font-size: 30px;
+
+    }
+
+    .artigo-contato h2,
+    .artigos-relacionados h2 {
+
+        font-size: 32px;
+
+    }
+
+    .artigo-contato {
+
+        padding: 35px 20px;
+
+    }
+
+}
+
+/* ==========================================
+   PESQUISA E FILTROS DOS ARTIGOS
+   ========================================== */
+
+.artigos-ferramentas {
+
+    margin-bottom: 30px;
+
+}
+
+/* CAMPO DE PESQUISA */
+
+.artigos-pesquisa {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 0 20px;
+
+    background: #302019;
+
+    border: 1px solid rgba(184, 154, 98, .3);
+
+    margin-bottom: 25px;
+
+    transition: border-color .3s ease;
+
+}
+
+.artigos-pesquisa:focus-within {
+
+    border-color: #b89a62;
+
+}
+
+.artigos-pesquisa i {
+
+    color: #b89a62;
+
+    font-size: 18px;
+
+}
+
+.artigos-pesquisa input {
+
+    width: 100%;
+
+    padding: 20px 0;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    color: #f3e8d8;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 14px;
+
+}
+
+.artigos-pesquisa input::placeholder {
+
+    color: #bcae9f;
+
+}
+
+/* FILTROS */
+
+.artigos-filtros {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+}
+
+.artigos-filtro {
+
+    padding: 12px 18px;
+
+    background: #302019;
+
+    border: 1px solid rgba(184, 154, 98, .3);
+
+    color: #e1d3c3;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+.artigos-filtro:hover {
+
+    border-color: #b89a62;
+
+    color: #d7b77b;
+
+}
+
+.artigos-filtro.active {
+
+    background: #b89a62;
+
+    border-color: #b89a62;
+
+    color: #1c130f;
+
+}
+
+/* CONTADOR DE RESULTADOS */
+
+.artigos-resultados {
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 12px;
+
+    color: #bcae9f;
+
+}
+
+/* ==========================================
+   PAGINAÇÃO
+   ========================================== */
+
+.artigos-paginacao {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 45px;
+
+}
+
+.artigos-paginacao[hidden] {
+
+    display: none !important;
+
+}
+
+.artigos-paginacao button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 42px;
+    height: 42px;
+
+    padding: 0 12px;
+
+    background: #302019;
+
+    border: 1px solid rgba(184, 154, 98, .3);
+
+    color: #d7b77b;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+.artigos-paginacao button:hover:not(:disabled) {
+
+    border-color: #b89a62;
+
+}
+
+.artigos-paginacao button.active {
+
+    background: #b89a62;
+
+    border-color: #b89a62;
+
+    color: #1c130f;
+
+}
+
+.artigos-paginacao button:disabled {
+
+    opacity: .35;
+
+    cursor: default;
+
+}
+
+.artigos-paginacao span {
+
+    color: #b89a62;
+
+    padding: 0 5px;
+
+}
+
+/* ACESSIBILIDADE */
+
+.artigos-filtro:focus-visible,
+.artigos-paginacao button:focus-visible {
+
+    outline: 2px solid #d7b77b;
+
+    outline-offset: 3px;
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .artigos-filtros {
+
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        padding-bottom: 12px;
+
+        scrollbar-width: thin;
+
+        scrollbar-color: #b89a62 #302019;
+
+    }
+
+    .artigos-filtro {
+
+        flex-shrink: 0;
+
+        padding: 10px 14px;
+
+        white-space: nowrap;
+
+    }
+
+    .artigos-pesquisa input {
+
+        font-size: 16px;
+
+        padding: 16px 0;
+
+    }
+
+    .artigos-paginacao {
+
+        gap: 6px;
+
+        margin-top: 30px;
+
+    }
+
+    .artigos-paginacao button {
+
+        min-width: 36px;
+
+        height: 38px;
+
+    }
+
+}
+.artigos-grid {
+
+    scroll-margin-top: 150px;
+
+}
+
+@media (max-width: 600px) {
+
+    .artigos-grid {
+
+        scroll-margin-top: 100px;
+
+    }
+
+}

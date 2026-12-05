@@ -226,6 +226,10 @@ def coletar():
 
             fontes_ok += 1
 
+            print(f"Feed recebido: {len(feed.entries)} publicações.")
+
+            quantidade_antes = len(noticias)
+
             for item in feed.entries:
 
                 titulo = item.get("title", "").strip()
@@ -273,6 +277,12 @@ def coletar():
                 })
 
                 links_utilizados.add(link)
+
+            quantidade_coletada = len(noticias) - quantidade_antes
+
+            print(
+                f"Notícias aproveitadas: {quantidade_coletada}"
+            )
 
         except Exception as erro:
 
