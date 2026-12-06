@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-06T07:51:47.716814+00:00",
+    "atualizado_em": "2026-12-06T20:43:04.821283+00:00",
     "noticias": [
         {
             "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
@@ -254,6 +254,69 @@
             "data": "2026-11-24T12:03:00+00:00"
         },
         {
+            "titulo": "A retratação da vítima não autoriza a absolvição em revisão criminal quando não apoiada nas demais provas dos autos.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='8766'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-11-17T03:00:00+00:00"
+        },
+        {
+            "titulo": "O crime de lavagem de capitais é autônomo em relação à infração penal antecedente, sendo suficientes indícios da origem ilícita dos valores.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='3923'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-11-11T03:00:00+00:00"
+        },
+        {
+            "titulo": "A prisão preventiva é admitida para garantir o cumprimento de medidas protetivas em casos de violência doméstica e familiar.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='4086'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-08-25T03:00:00+00:00"
+        },
+        {
+            "titulo": "A revogação das medidas protetivas da Lei Maria da Penha exige a oitiva prévia da vítima.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='9015'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-08-13T03:00:00+00:00"
+        },
+        {
+            "titulo": "A ação penal por lesão corporal (ainda que leve) e vias de fato em contexto de violência doméstica independe de representação da vítima.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='4246'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-08-13T03:00:00+00:00"
+        },
+        {
+            "titulo": "A Lei Maria da Penha aplica-se à violência doméstica e familiar contra mulheres, inclusive mulheres trans, independentemente do gênero de quem pratica a agressão.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='12078'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-08-04T03:00:00+00:00"
+        },
+        {
+            "titulo": "A Lei Maria da Penha se aplica às agressões ocorridas em relações entre namorados independentemente de coabitação.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='2339'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-08-04T03:00:00+00:00"
+        },
+        {
+            "titulo": "O cultivo ou a importação das sementes da Cannabis Sativa (canabidiol), para fins medicinais, não configuram conduta criminosa.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='8784'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-07-21T03:00:00+00:00"
+        },
+        {
+            "titulo": "É possível a concessão de salvo-conduto para o cultivo de cannabis sativa para fins medicinais, desde que comprovada a necessidade terapêutica por documentação suficiente.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='12013'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2026-07-21T03:00:00+00:00"
+        },
+        {
             "titulo": "EDIÇÃO N. 281: DIREITO PENAL E PROCESSUAL PENAL EM AMBIENTE DIGITAL III",
             "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=281",
             "fonte": "STJ Jurisprudência em Teses",
@@ -303,6 +366,13 @@
             "data": "2024-05-10T03:00:00+00:00"
         },
         {
+            "titulo": "A palavra da vítima tem especial relevância nos casos de violência doméstica, pois esses crimes geralmente ocorrem sem a presença de testemunhas.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='7592'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2022-06-20T03:00:00+00:00"
+        },
+        {
             "titulo": "EDIÇÃO N. 177: ICMS - IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, BENS E SERVIÇOS \nIII",
             "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=177",
             "fonte": "STJ Jurisprudência em Teses",
@@ -350,6 +420,13 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "tributario",
             "data": "2020-10-02T03:00:00+00:00"
+        },
+        {
+            "titulo": "O tráfico de drogas próximo a locais protegidos por lei, como escolas e presídios, autoriza o aumento da pena mesmo que a venda não seja destinada aos frequentadores desses locais.",
+            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='6870'",
+            "fonte": "STJ Pesquisa Pronta",
+            "categoria": "criminal",
+            "data": "2020-09-28T03:00:00+00:00"
         },
         {
             "titulo": "EDIÇÃO N. 156: LEI DE EXECUÇÃO FISCAL - III",
