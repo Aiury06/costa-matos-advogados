@@ -1,12 +1,26 @@
 {
-    "atualizado_em": "2026-12-08T02:17:54.979451+00:00",
+    "atualizado_em": "2026-12-08T18:45:42.725436+00:00",
     "noticias": [
+        {
+            "titulo": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/apos-40-anos-no-congresso-paim-e-elogiado-por-firmeza-cortesia-e-boa-politica",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-08T18:36:06+00:00"
+        },
         {
             "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
             "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
             "fonte": "Agência Câmara",
             "categoria": "tributario",
-            "data": "2026-12-07T22:01:00+00:00"
+            "data": "2026-12-08T10:40:00+00:00"
+        },
+        {
+            "titulo": "Comissão especial pode votar nesta terça-feira parecer sobre redução da maioridade penal",
+            "link": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-08T10:24:00+00:00"
         },
         {
             "titulo": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
@@ -56,13 +70,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-07T18:56:03+00:00"
-        },
-        {
-            "titulo": "Comissão especial pode votar nesta terça-feira parecer sobre redução da maioridade penal",
-            "link": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-12-07T16:02:00+00:00"
         },
         {
             "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
@@ -693,13 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "previdenciario",
             "data": "2015-05-13T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 32: PRISÃO PREVENTIVA",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=32",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2015-04-15T03:00:00+00:00"
         }
     ]
 }
