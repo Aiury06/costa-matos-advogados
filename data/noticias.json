@@ -1,6 +1,69 @@
 {
-    "atualizado_em": "2026-12-07T08:33:16.425416+00:00",
+    "atualizado_em": "2026-12-08T02:17:54.979451+00:00",
     "noticias": [
+        {
+            "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+            "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-07T22:01:00+00:00"
+        },
+        {
+            "titulo": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/violencia-contra-mulheres-e-cotas-foram-destaques-de-debate-sobre-direitos-humanos",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-07T20:38:01+00:00"
+        },
+        {
+            "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-07T20:36:40+00:00"
+        },
+        {
+            "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-07T20:28:31+00:00"
+        },
+        {
+            "titulo": "Saúde mental de profissionais da comunicação abre pauta do CCS em 2027",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/saude-mental-de-profissionais-da-comunicacao-abre-pauta-do-ccs-em-2027",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-07T20:11:11+00:00"
+        },
+        {
+            "titulo": "Pessoas com doença de Huntington lutam por tratamento e acesso a remédios",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/pessoas-com-doenca-de-huntington-lutam-por-tratamento-e-acesso-a-remedios",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-07T19:49:46+00:00"
+        },
+        {
+            "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-07T19:34:59+00:00"
+        },
+        {
+            "titulo": "Política de preços para livros está na pauta do Plenário desta quarta-feira",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/politica-de-precos-para-livros-esta-na-pauta-do-plenario-desta-quarta-feira",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-07T18:56:03+00:00"
+        },
+        {
+            "titulo": "Comissão especial pode votar nesta terça-feira parecer sobre redução da maioridade penal",
+            "link": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-07T16:02:00+00:00"
+        },
         {
             "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
@@ -637,41 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "criminal",
             "data": "2015-04-15T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 28: IMPOSTO DE RENDA",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=28",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2015-02-18T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 20: CRIME CONTINUADO - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=20",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2014-09-17T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 17: CRIME CONTINUADO - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=17",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2014-08-06T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 7: FALTA GRAVE EM EXECUÇÃO PENAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=7",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2014-02-19T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 27: ESTATUTO DA CRIANÇA E DO ADOLESCENTE - GUARDA E ADOÇÃO",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=27",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "familia",
-            "data": "2014-02-04T02:00:00+00:00"
         }
     ]
 }
