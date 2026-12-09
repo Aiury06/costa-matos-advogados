@@ -1,6 +1,76 @@
 {
-    "atualizado_em": "2026-12-08T18:45:42.725436+00:00",
+    "atualizado_em": "2026-12-09T11:41:24.500801+00:00",
     "noticias": [
+        {
+            "titulo": "Regras contra falsificação de alimentos, bebidas e cigarros retornam à Câmara",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-09T00:37:49+00:00"
+        },
+        {
+            "titulo": "Áudio: CMA fará debate sobre projeto que torna incêndio florestal crime hediondo",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cma-fara-debate-sobre-projeto-que-torna-incendio-florestal-crime-hediondo",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-09T00:25:20+00:00"
+        },
+        {
+            "titulo": "Senado aprova aumento de penas para uso de celulares em presídios",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-09T00:21:10+00:00"
+        },
+        {
+            "titulo": "MP que destina R$ 300 milhões a ações de defesa civil vai à promulgação",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/mp-que-destina-r-300-milhoes-a-acoes-de-defesa-civil-vai-a-promulgacao",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-09T00:06:32+00:00"
+        },
+        {
+            "titulo": "Projeto que pune discriminação bancária contra políticos é adiado para quarta",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/projeto-que-pune-discriminacao-bancaria-contra-politicos-e-adiado-para-quarta",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-08T23:03:45+00:00"
+        },
+        {
+            "titulo": "Policiais penais e especialistas divergem sobre terceirização em presídios",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/policiais-penais-e-especialistas-divergem-sobre-terceirizacao-em-presidios",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-08T22:42:06+00:00"
+        },
+        {
+            "titulo": "Dra. Eudócia cobra fiscalização de mudanças em cargos públicos de Alagoas",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/dra-eudocia-cobra-fiscalizacao-de-mudancas-em-cargos-publicos-de-alagoas",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-08T22:37:33+00:00"
+        },
+        {
+            "titulo": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-08T22:26:36+00:00"
+        },
+        {
+            "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+            "link": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-08T21:33:00+00:00"
+        },
+        {
+            "titulo": "Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
+            "link": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-08T20:18:00+00:00"
+        },
         {
             "titulo": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/apos-40-anos-no-congresso-paim-e-elogiado-por-firmeza-cortesia-e-boa-politica",
@@ -630,76 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "criminal",
             "data": "2016-11-03T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 68: CONDOMÍNIO",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=68",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "imobiliario",
-            "data": "2016-10-19T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 65: ALIMENTOS",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=65",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "familia",
-            "data": "2016-09-07T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 63: REVISÃO CRIMINAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=63",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2016-08-10T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 53: LOCAÇÃO DE IMÓVEIS URBANOS",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=53",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "imobiliario",
-            "data": "2016-03-16T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 52: EXECUÇÃO FISCAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=52",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2016-03-02T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 50: UNIÃO ESTÁVEL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=50",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "familia",
-            "data": "2016-02-11T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 37: RECUPERAÇÃO JUDICIAL II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=37",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "empresarial",
-            "data": "2015-06-24T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 36: HABEAS CORPUS",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=36",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2015-06-10T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 35: RECUPERAÇÃO JUDICIAL - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=35",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "empresarial",
-            "data": "2015-05-27T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 34: APOSENTADORIA ESPECIAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=34",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "previdenciario",
-            "data": "2015-05-13T03:00:00+00:00"
         }
     ]
 }
