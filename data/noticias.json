@@ -1,6 +1,55 @@
 {
-    "atualizado_em": "2026-12-09T11:41:24.500801+00:00",
+    "atualizado_em": "2026-12-10T03:19:31.849978+00:00",
     "noticias": [
+        {
+            "titulo": "Áudio: Proibição da venda de alimentos ultraprocessados nas escolas vai à Câmara",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proibicao-da-venda-de-alimentos-ultraprocessados-nas-escolas-vai-a-camara",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-10T01:25:51+00:00"
+        },
+        {
+            "titulo": "Senado aprova regulação do streaming, que vai à sanção",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-10T01:02:41+00:00"
+        },
+        {
+            "titulo": "Senado aprova projeto que aumenta penas para crimes sexuais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-projeto-que-aumenta-penas-para-crimes-sexuais",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-10T00:29:57+00:00"
+        },
+        {
+            "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-09T23:06:34+00:00"
+        },
+        {
+            "titulo": "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-09T23:05:50+00:00"
+        },
+        {
+            "titulo": "Projeto proíbe qualquer tipo de perdão a condenados por crimes contra crianças",
+            "link": "https://www.camara.leg.br/noticias/1307034-projeto-proibe-qualquer-tipo-de-perdao-a-condenados-por-crimes-contra-criancas",
+            "fonte": "Agência Câmara",
+            "categoria": "previdenciario",
+            "data": "2026-12-09T18:22:00+00:00"
+        },
+        {
+            "titulo": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+            "link": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+            "fonte": "Agência Câmara",
+            "categoria": "previdenciario",
+            "data": "2026-12-09T11:42:00+00:00"
+        },
         {
             "titulo": "Regras contra falsificação de alimentos, bebidas e cigarros retornam à Câmara",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara",
@@ -651,55 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "imobiliario",
             "data": "2018-08-10T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 105: PROVAS NO PROCESSO PENAL - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=105",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2018-06-08T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 94: APOSENTADORIA RURAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=94",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "previdenciario",
-            "data": "2017-11-29T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 77: ALIMENTOS - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=77",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "familia",
-            "data": "2017-03-22T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 72: COMPETÊNCIA CRIMINAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=72",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2016-12-14T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 71: PREVIDÊNCIA COMPLEMENTAR",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=71",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "previdenciario",
-            "data": "2016-11-30T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 70: DIREITO TRIBUTÁRIO - PARTE GERAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=70",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2016-11-16T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 69: NULIDADES NO PROCESSO PENAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=69",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2016-11-03T02:00:00+00:00"
         }
     ]
 }
