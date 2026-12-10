@@ -1,6 +1,41 @@
 {
-    "atualizado_em": "2026-12-10T03:19:31.849978+00:00",
+    "atualizado_em": "2026-12-10T23:09:48.348555+00:00",
     "noticias": [
+        {
+            "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-10T22:30:47+00:00"
+        },
+        {
+            "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-10T21:24:24+00:00"
+        },
+        {
+            "titulo": "Política nacional de incentivo à fruticultura segue para o Plenário",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/politica-nacional-de-incentivo-a-fruticultura-segue-para-o-plenario",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-10T21:16:25+00:00"
+        },
+        {
+            "titulo": "Termos como 'leite' e 'iogurte' podem ficar restritos a produtos lácteos, decide CRA",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/termos-como-leite-e-iogurte-podem-ficar-restritos-a-produtos-lacteos-decide-cra",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-10T20:43:57+00:00"
+        },
+        {
+            "titulo": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-10T20:28:13+00:00"
+        },
         {
             "titulo": "Áudio: Proibição da venda de alimentos ultraprocessados nas escolas vai à Câmara",
             "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proibicao-da-venda-de-alimentos-ultraprocessados-nas-escolas-vai-a-camara",
@@ -665,41 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "criminal",
             "data": "2019-03-08T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 118: IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=118",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2019-02-08T02:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 113: DA DISSOLUÇÃO DA SOCIEDADE CONJUGAL E DA UNIÃO ESTÁVEL - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=113",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "familia",
-            "data": "2018-10-31T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 111: PROVAS NO PROCESSO PENAL - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=111",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2018-10-05T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 110: DOS CONTRATOS DE PROMESSA DE COMPRA E VENDA E DE \nCOMPRA E VENDA DE BENS IMÓVEIS - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=110",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "imobiliario",
-            "data": "2018-09-21T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 107: DOS CONTRATOS DE PROMESSA DE COMPRA E VENDA E DE \nCOMPRA E VENDA DE BENS IMÓVEIS - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=107",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "imobiliario",
-            "data": "2018-08-10T03:00:00+00:00"
         }
     ]
 }
