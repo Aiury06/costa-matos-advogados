@@ -1,12 +1,61 @@
 {
-    "atualizado_em": "2026-12-10T23:09:48.348555+00:00",
+    "atualizado_em": "2026-12-11T15:23:35.643564+00:00",
     "noticias": [
         {
-            "titulo": "Izalci exalta trabalha dos auditores independentes em sessão especial",
+            "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T14:45:59+00:00"
+        },
+        {
+            "titulo": "MP amplia recursos de loterias para esporte e destina parcela à Embratur",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcela-a-embratur",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T13:45:21+00:00"
+        },
+        {
+            "titulo": "Áudio: Avança projeto com incentivo permanente à reciclagem",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-com-incentivo-permanente-a-reciclagem",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T11:45:38+00:00"
+        },
+        {
+            "titulo": "Áudio: Debatedoras cobram maior proteção à vítima de imagem íntima produzida por IA",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedoras-cobram-maior-protecao-a-vitima-de-imagem-intima-produzida-por-ia",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-11T11:43:04+00:00"
+        },
+        {
+            "titulo": "Áudio: Senado aprova pacote que taxa big techs e eleva imposto de bancos",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T11:31:46+00:00"
+        },
+        {
+            "titulo": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
+            "link": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-10T22:50:00+00:00"
+        },
+        {
+            "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-10T22:30:47+00:00"
+        },
+        {
+            "titulo": "Projeto protege herdeiro excluído da divisão de bens ocultos em holdings",
+            "link": "https://www.camara.leg.br/noticias/1307036-projeto-protege-herdeiro-excluido-da-divisao-de-bens-ocultos-em-holdings",
+            "fonte": "Agência Câmara",
+            "categoria": "sucessoes",
+            "data": "2026-12-10T21:38:00+00:00"
         },
         {
             "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
@@ -35,6 +84,20 @@
             "fonte": "Agência Senado",
             "categoria": "imobiliario",
             "data": "2026-12-10T20:28:13+00:00"
+        },
+        {
+            "titulo": "Nova lei fixa prazo maior para pedido de reparação por crime sexual contra crianças e adolescentes",
+            "link": "https://www.camara.leg.br/noticias/1328177-nova-lei-fixa-prazo-maior-para-pedido-de-reparacao-por-crime-sexual-contra-criancas-e-adolescentes",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-10T17:48:00+00:00"
+        },
+        {
+            "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+            "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-10T12:54:00+00:00"
         },
         {
             "titulo": "Áudio: Proibição da venda de alimentos ultraprocessados nas escolas vai à Câmara",
@@ -637,69 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "tributario",
             "data": "2020-10-16T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 157: LEI DE EXECUÇÃO FISCAL - IV",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=157",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2020-10-02T03:00:00+00:00"
-        },
-        {
-            "titulo": "O tráfico de drogas próximo a locais protegidos por lei, como escolas e presídios, autoriza o aumento da pena mesmo que a venda não seja destinada aos frequentadores desses locais.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='6870'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2020-09-28T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 156: LEI DE EXECUÇÃO FISCAL - III",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=156",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2020-09-18T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 155: LEI DE EXECUÇÃO FISCAL - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=155",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2020-09-04T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 146: FALTA GRAVE EM EXECUÇÃO PENAL - IV",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=146",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2020-04-17T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 145: FALTA GRAVE EM EXECUÇÃO PENAL - III",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=145",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2020-04-03T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 144: FALTA GRAVE EM EXECUÇÃO PENAL - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=144",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2020-03-20T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 121: IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, BENS E SERVIÇOS - ICMS",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=121",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2019-03-22T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 120: DA PRISÃO EM FLAGRANTE",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=120",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2019-03-08T03:00:00+00:00"
         }
     ]
 }
