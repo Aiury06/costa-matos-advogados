@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-11T15:23:35.643564+00:00",
+    "atualizado_em": "2026-12-12T09:44:58.145440+00:00",
     "noticias": [
+        {
+            "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T21:28:44+00:00"
+        },
+        {
+            "titulo": "LDO de 2027 e vetos presidenciais estão na pauta do Congresso na terça",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-11T19:45:14+00:00"
+        },
+        {
+            "titulo": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
+            "link": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
+            "fonte": "Agência Câmara",
+            "categoria": "familia",
+            "data": "2026-12-11T18:53:00+00:00"
+        },
+        {
+            "titulo": "Mineração divide lideranças indígenas e setor produtivo em audiência",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mineracao-divide-liderancas-indigenas-e-setor-produtivo-em-audiencia",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-11T18:52:39+00:00"
+        },
+        {
+            "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
+            "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-11T18:49:00+00:00"
+        },
+        {
+            "titulo": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-11T17:09:46+00:00"
+        },
         {
             "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
@@ -91,6 +133,13 @@
             "fonte": "Agência Câmara",
             "categoria": "criminal",
             "data": "2026-12-10T17:48:00+00:00"
+        },
+        {
+            "titulo": "Novo ajuste fiscal altera regras de crédito presumido para instituições financeiras",
+            "link": "https://www.camara.leg.br/noticias/1328100-novo-ajuste-fiscal-altera-regras-de-credito-presumido-para-instituicoes-financeiras",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-10T13:42:00+00:00"
         },
         {
             "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
@@ -651,55 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "sucessoes",
             "data": "2024-05-10T03:00:00+00:00"
-        },
-        {
-            "titulo": "A palavra da vítima tem especial relevância nos casos de violência doméstica, pois esses crimes geralmente ocorrem sem a presença de testemunhas.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='7592'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2022-06-20T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 177: ICMS - IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, BENS E SERVIÇOS \nIII",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=177",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2021-09-24T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 175: ICMS - IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, BENS E SERVIÇOS\n-\nII",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=175",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2021-08-27T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 167: DO CRIME DE LAVAGEM - II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=167",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2021-04-09T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 166: DO CRIME DE LAVAGEM - I",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=166",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2021-03-26T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 159: LEI DE EXECUÇÃO FISCAL - VI",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=159",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2020-10-30T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 158: LEI DE EXECUÇÃO FISCAL - V",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=158",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "tributario",
-            "data": "2020-10-16T03:00:00+00:00"
         }
     ]
 }
