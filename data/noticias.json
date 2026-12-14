@@ -1,6 +1,13 @@
 {
-    "atualizado_em": "2026-12-13T21:55:38.294888+00:00",
+    "atualizado_em": "2026-12-14T14:29:30.787671+00:00",
     "noticias": [
+        {
+            "titulo": "Promulgada lei que destina R$ 300 milhões a ações de defesa civil",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-14T12:51:51+00:00"
+        },
         {
             "titulo": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
@@ -693,13 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "criminal",
             "data": "2024-05-23T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 235: SUCESSÃO TESTAMENTÁRIA",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=235",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "sucessoes",
-            "data": "2024-05-10T03:00:00+00:00"
         }
     ]
 }
