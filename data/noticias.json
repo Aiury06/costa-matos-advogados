@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-14T14:29:30.787671+00:00",
+    "atualizado_em": "2026-12-15T14:09:09.945804+00:00",
     "noticias": [
+        {
+            "titulo": "Lei dá nome de Raul Randon a trecho da BR-116",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-15T13:43:26+00:00"
+        },
+        {
+            "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+            "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-15T11:52:00+00:00"
+        },
+        {
+            "titulo": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
+            "link": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
+            "fonte": "Agência Câmara",
+            "categoria": "familia",
+            "data": "2026-12-15T11:39:00+00:00"
+        },
         {
             "titulo": "Promulgada lei que destina R$ 300 milhões a ações de defesa civil",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
@@ -21,13 +42,6 @@
             "fonte": "Agência Senado",
             "categoria": "previdenciario",
             "data": "2026-12-11T19:45:14+00:00"
-        },
-        {
-            "titulo": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
-            "link": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
-            "fonte": "Agência Câmara",
-            "categoria": "familia",
-            "data": "2026-12-11T18:53:00+00:00"
         },
         {
             "titulo": "Mineração divide lideranças indígenas e setor produtivo em audiência",
@@ -686,20 +700,6 @@
             "fonte": "STJ Jurisprudência em Teses",
             "categoria": "empresarial",
             "data": "2025-02-07T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 237: BUSCA E APREENSÃO EM PROCESSO PENAL II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=237",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2024-06-07T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 236: BUSCA E APREENSÃO EM PROCESSO PENAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=236",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2024-05-23T03:00:00+00:00"
         }
     ]
 }
