@@ -1,6 +1,41 @@
 {
-    "atualizado_em": "2026-12-15T14:09:09.945804+00:00",
+    "atualizado_em": "2026-12-16T08:42:31.921248+00:00",
     "noticias": [
+        {
+            "titulo": "Medidas de proteção a investidores em ativos virtuais seguem para sanção",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-16T02:15:55+00:00"
+        },
+        {
+            "titulo": "Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-16T02:12:27+00:00"
+        },
+        {
+            "titulo": "Aprovado projeto que ratifica competências da Advocacia do Senado",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovado-projeto-que-ratifica-competencias-da-advocacia-do-senado",
+            "fonte": "Agência Senado",
+            "categoria": "extrajudicial",
+            "data": "2026-12-16T01:57:32+00:00"
+        },
+        {
+            "titulo": "Câmara aprova regra mais rígida de progressão para condenado por crime contra o patrimônio praticado com violência",
+            "link": "https://www.camara.leg.br/noticias/1329965-camara-aprova-regra-mais-rigida-de-progressao-para-condenado-por-crime-contra-o-patrimonio-praticado-com-violencia",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-15T22:05:00+00:00"
+        },
+        {
+            "titulo": "Cancelado debate sobre transição da reforma tributária e impacto na base de cálculo do ICMS",
+            "link": "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-15T16:51:00+00:00"
+        },
         {
             "titulo": "Lei dá nome de Raul Randon a trecho da BR-116",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
@@ -665,41 +700,6 @@
             "fonte": "STJ Pesquisa Pronta",
             "categoria": "criminal",
             "data": "2026-07-21T03:00:00+00:00"
-        },
-        {
-            "titulo": "É possível a concessão de salvo-conduto para o cultivo de cannabis sativa para fins medicinais, desde que comprovada a necessidade terapêutica por documentação suficiente.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='12013'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-07-21T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 281: DIREITO PENAL E PROCESSUAL PENAL EM AMBIENTE DIGITAL III",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=281",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2026-05-29T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 280: DIREITO PENAL E PROCESSUAL PENAL EM AMBIENTE DIGITAL II",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=280",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2026-05-15T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 279: DIREITO PENAL E PROCESSUAL PENAL EM AMBIENTE DIGITAL",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=279",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "criminal",
-            "data": "2026-04-24T03:00:00+00:00"
-        },
-        {
-            "titulo": "EDIÇÃO N. 252: 20 ANOS DA LEI DE RECUPERAÇÃO JUDICIAL E EXTRAJUDICIAL E FALÊNCIA\n(LEI N. 11.101/2005)",
-            "link": "https://scon.stj.jus.br/SCON/jt/?action=file&num=252",
-            "fonte": "STJ Jurisprudência em Teses",
-            "categoria": "empresarial",
-            "data": "2025-02-07T03:00:00+00:00"
         }
     ]
 }
