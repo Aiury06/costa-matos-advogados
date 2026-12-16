@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-16T08:42:31.921248+00:00",
+    "atualizado_em": "2026-12-16T21:13:34.329766+00:00",
     "noticias": [
+        {
+            "titulo": "Áudio: Avança projeto que facilita aposentadoria de trabalhadora rural",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-que-facilita-aposentadoria-de-trabalhadora-rural",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-16T21:05:14+00:00"
+        },
+        {
+            "titulo": "Política de economia circular, que prioriza reúso e conserto, vai à sanção",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-de-economia-circular-que-prioriza-reuso-e-conserto-vai-a-sancao",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-16T20:14:24+00:00"
+        },
+        {
+            "titulo": "Áudio: CTFC aprova alerta de alto potencial cancerígeno em rótulos de ultraprocessados",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ctfc-aprova-alerta-de-alto-potencial-cancerigeno-em-rotulos-de-ultraprocessados",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-16T20:01:24+00:00"
+        },
+        {
+            "titulo": "Comissão aprova projeto que facilita venda de bens de empresas em recuperação extrajudicial",
+            "link": "https://www.camara.leg.br/noticias/1330237-comissao-aprova-projeto-que-facilita-venda-de-bens-de-empresas-em-recuperacao-extrajudicial",
+            "fonte": "Agência Câmara",
+            "categoria": "extrajudicial",
+            "data": "2026-12-16T14:35:00+00:00"
+        },
+        {
+            "titulo": "MP do Desenrola 3.0 prevê R$ 750 milhões para fundo garantidor da habitação popular",
+            "link": "https://www.camara.leg.br/noticias/1330163-mp-do-desenrola-3-0-preve-r-750-milhoes-para-fundo-garantidor-da-habitacao-popular",
+            "fonte": "Agência Câmara",
+            "categoria": "previdenciario",
+            "data": "2026-12-16T13:58:00+00:00"
+        },
+        {
+            "titulo": "Desenrola 3.0 prevê renegociação de dívidas até junho de 2028",
+            "link": "https://www.camara.leg.br/noticias/1330156-desenrola-3-0-preve-renegociacao-de-dividas-ate-junho-de-2028",
+            "fonte": "Agência Câmara",
+            "categoria": "extrajudicial",
+            "data": "2026-12-16T11:55:00+00:00"
+        },
         {
             "titulo": "Medidas de proteção a investidores em ativos virtuais seguem para sanção",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
@@ -658,48 +700,6 @@
             "fonte": "STJ Pesquisa Pronta",
             "categoria": "criminal",
             "data": "2026-11-11T03:00:00+00:00"
-        },
-        {
-            "titulo": "A prisão preventiva é admitida para garantir o cumprimento de medidas protetivas em casos de violência doméstica e familiar.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='4086'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-08-25T03:00:00+00:00"
-        },
-        {
-            "titulo": "A revogação das medidas protetivas da Lei Maria da Penha exige a oitiva prévia da vítima.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='9015'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-08-13T03:00:00+00:00"
-        },
-        {
-            "titulo": "A ação penal por lesão corporal (ainda que leve) e vias de fato em contexto de violência doméstica independe de representação da vítima.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='4246'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-08-13T03:00:00+00:00"
-        },
-        {
-            "titulo": "A Lei Maria da Penha aplica-se à violência doméstica e familiar contra mulheres, inclusive mulheres trans, independentemente do gênero de quem pratica a agressão.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='12078'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-08-04T03:00:00+00:00"
-        },
-        {
-            "titulo": "A Lei Maria da Penha se aplica às agressões ocorridas em relações entre namorados independentemente de coabitação.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='2339'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-08-04T03:00:00+00:00"
-        },
-        {
-            "titulo": "O cultivo ou a importação das sementes da Cannabis Sativa (canabidiol), para fins medicinais, não configuram conduta criminosa.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='8784'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-07-21T03:00:00+00:00"
         }
     ]
 }
