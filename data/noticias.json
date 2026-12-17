@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-16T21:13:34.329766+00:00",
+    "atualizado_em": "2026-12-17T06:06:01.912606+00:00",
     "noticias": [
+        {
+            "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+            "link": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
+            "fonte": "Agência Câmara",
+            "categoria": "imobiliario",
+            "data": "2026-12-17T05:33:00+00:00"
+        },
+        {
+            "titulo": "Áudio: Vai à Câmara projeto de redução da fração mínima de parcelamento de imóveis rurais",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-camara-projeto-de-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-17T03:44:29+00:00"
+        },
+        {
+            "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-17T03:15:25+00:00"
+        },
         {
             "titulo": "Áudio: Avança projeto que facilita aposentadoria de trabalhadora rural",
             "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-que-facilita-aposentadoria-de-trabalhadora-rural",
@@ -679,27 +700,6 @@
             "fonte": "Agência Câmara",
             "categoria": "criminal",
             "data": "2026-11-25T17:11:00+00:00"
-        },
-        {
-            "titulo": "Comissão especial debate redução da maioridade penal para 16 anos",
-            "link": "https://www.camara.leg.br/noticias/1321742-comissao-especial-debate-reducao-da-maioridade-penal-para-16-anos",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-11-24T12:03:00+00:00"
-        },
-        {
-            "titulo": "A retratação da vítima não autoriza a absolvição em revisão criminal quando não apoiada nas demais provas dos autos.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='8766'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-11-17T03:00:00+00:00"
-        },
-        {
-            "titulo": "O crime de lavagem de capitais é autônomo em relação à infração penal antecedente, sendo suficientes indícios da origem ilícita dos valores.",
-            "link": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='3923'",
-            "fonte": "STJ Pesquisa Pronta",
-            "categoria": "criminal",
-            "data": "2026-11-11T03:00:00+00:00"
         }
     ]
 }
