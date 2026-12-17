@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-17T13:26:12.915321+00:00",
+    "atualizado_em": "2026-12-17T22:14:45.070165+00:00",
     "noticias": [
+        {
+            "titulo": "Áudio: Mudança na cobrança de IBS e CBS sobre produtos in natura vai à Câmara",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mudanca-na-cobranca-de-ibs-e-cbs-sobre-produtos-in-natura-vai-a-camara",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-17T21:58:51+00:00"
+        },
+        {
+            "titulo": "Áudio: Senado aprova regras de rotulagem para produtos similares aos lácteos",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-regras-de-rotulagem-para-produtos-similares-aos-lacteos",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-17T21:56:55+00:00"
+        },
+        {
+            "titulo": "Senado premia ideias de estudantes sobre Libras e conforto térmico em escolas",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-premia-ideias-de-estudantes-sobre-libras-e-conforto-termico-em-escolas",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-17T21:38:14+00:00"
+        },
+        {
+            "titulo": "Comissão externa aprova relatório com propostas de combate à pirataria e ao crime organizado",
+            "link": "https://www.camara.leg.br/noticias/1331151-comissao-externa-aprova-relatorio-com-propostas-de-combate-a-pirataria-e-ao-crime-organizado",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-17T19:46:00+00:00"
+        },
+        {
+            "titulo": "Áudio: Audiência de custódia por vídeo pode ganhar novas regras",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/audiencia-de-custodia-por-video-pode-ganhar-novas-regras",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-17T19:07:12+00:00"
+        },
+        {
+            "titulo": "CDH aprova  garantia de atendimento presencial a idosos em serviços essenciais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-17T16:35:15+00:00"
+        },
         {
             "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
             "link": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
@@ -658,48 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-11-30T20:09:23+00:00"
-        },
-        {
-            "titulo": "Áudio: CSP analisa confisco de bens usados em crimes sexuais e tráfico de crianças",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/11/copy_of_csp-analisa-confisco-de-bens-usados-em-crimes-sexuais-e-trafico-de-criancas",
-            "fonte": "Agência Senado",
-            "categoria": "imobiliario",
-            "data": "2026-11-30T16:55:29+00:00"
-        },
-        {
-            "titulo": "Comissão especial adia votação de parecer sobre redução da maioridade penal para quarta-feira",
-            "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-11-30T16:45:00+00:00"
-        },
-        {
-            "titulo": "Áudio: Debate abordará projeto que criminaliza cirurgia de transexualização em menores",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/11/debate-abordara-projeto-que-criminaliza-cirurgia-de-transexualizacao-em-menores",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-11-30T16:39:08+00:00"
-        },
-        {
-            "titulo": "Especialistas divergem sobre proposta de redução da maioridade penal durante debate na Câmara",
-            "link": "https://www.camara.leg.br/noticias/1323059-especialistas-divergem-sobre-proposta-de-reducao-da-maioridade-penal-durante-debate-na-camara",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-11-25T22:37:00+00:00"
-        },
-        {
-            "titulo": "Comissão de Orçamento aprova relatório que eleva em R$ 37,1 bilhões a previsão de receita para 2027",
-            "link": "https://www.camara.leg.br/noticias/1322856-comissao-de-orcamento-aprova-relatorio-que-eleva-em-r-371-bilhoes-a-previsao-de-receita-para-2027",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-11-25T18:27:00+00:00"
-        },
-        {
-            "titulo": "Comissão aprova projeto que esclarece crime de corrupção de criança e adolescente",
-            "link": "https://www.camara.leg.br/noticias/1322841-comissao-aprova-projeto-que-esclarece-crime-de-corrupcao-de-crianca-e-adolescente",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-11-25T17:11:00+00:00"
         }
     ]
 }
