@@ -1,6 +1,41 @@
 {
-    "atualizado_em": "2026-12-17T22:14:45.070165+00:00",
+    "atualizado_em": "2026-12-18T05:37:02.639849+00:00",
     "noticias": [
+        {
+            "titulo": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-18T01:53:47+00:00"
+        },
+        {
+            "titulo": "Áudio: Sancionada lei que taxa big techs e eleva tributo dos bancos",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sancionada-lei-que-taxa-big-techs-e-eleva-tributo-dos-bancos",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-18T00:42:05+00:00"
+        },
+        {
+            "titulo": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-18T00:38:55+00:00"
+        },
+        {
+            "titulo": "Congresso mantém vetos sobre Auxílio Gás, saúde e turismo",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-18T00:13:54+00:00"
+        },
+        {
+            "titulo": "Vale-cultura também poderá ser utilizado em eventos esportivos",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vale-cultura-tambem-podera-ser-utilizado-em-eventos-esportivos",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-18T00:13:21+00:00"
+        },
         {
             "titulo": "Áudio: Mudança na cobrança de IBS e CBS sobre produtos in natura vai à Câmara",
             "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mudanca-na-cobranca-de-ibs-e-cbs-sobre-produtos-in-natura-vai-a-camara",
@@ -665,41 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "sucessoes",
             "data": "2026-12-01T13:40:38+00:00"
-        },
-        {
-            "titulo": "Projeto aumenta valor máximo para transferência de imóvel sem necessidade de escritura pública",
-            "link": "https://www.camara.leg.br/noticias/1307453-projeto-aumenta-valor-maximo-para-transferencia-de-imovel-sem-necessidade-de-escritura-publica",
-            "fonte": "Agência Câmara",
-            "categoria": "imobiliario",
-            "data": "2026-12-01T12:36:00+00:00"
-        },
-        {
-            "titulo": "Senado pode votar aumento de punição para uso de celular em presídios",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-11-30T20:56:53+00:00"
-        },
-        {
-            "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
-            "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-11-30T20:41:00+00:00"
-        },
-        {
-            "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-            "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-11-30T20:13:00+00:00"
-        },
-        {
-            "titulo": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-11-30T20:09:23+00:00"
         }
     ]
 }
