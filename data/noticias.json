@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-18T12:59:48.200832+00:00",
+    "atualizado_em": "2026-12-18T22:10:23.080716+00:00",
     "noticias": [
+        {
+            "titulo": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
+            "fonte": "Agência Senado",
+            "categoria": "sucessoes",
+            "data": "2026-12-18T19:15:52+00:00"
+        },
+        {
+            "titulo": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
+            "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
+            "fonte": "Agência Câmara",
+            "categoria": "familia",
+            "data": "2026-12-18T17:25:00+00:00"
+        },
+        {
+            "titulo": "Áudio: Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-18T16:29:05+00:00"
+        },
+        {
+            "titulo": "Uso de carros voadores no transporte urbano avança no Senado",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-18T16:21:20+00:00"
+        },
+        {
+            "titulo": "Áudio: Lei aumenta pena para tráfico de animais silvestres",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-aumenta-pena-para-trafico-de-animais-silvestres",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-18T15:44:04+00:00"
+        },
+        {
+            "titulo": "CI aprova regras para reaproveitar plataformas de petróleo",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-18T14:21:28+00:00"
+        },
         {
             "titulo": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
@@ -658,48 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-02T14:03:52+00:00"
-        },
-        {
-            "titulo": "Regulamentação da profissão de operador de telemarketing vai a Plenário",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/regulamentacao-da-profissao-de-operador-de-telemarketing-vai-a-plenario",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-02T14:00:32+00:00"
-        },
-        {
-            "titulo": "Punição por violência de gênero e raça no Senado vai a Plenário",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/punicao-por-violencia-de-genero-e-raca-no-senado-vai-a-plenario",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-02T13:42:25+00:00"
-        },
-        {
-            "titulo": "Comissão especial pode votar parecer sobre redução da maioridade penal nesta quarta-feira",
-            "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-reducao-da-maioridade-penal-nesta-quarta-feira",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-12-02T11:25:00+00:00"
-        },
-        {
-            "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
-            "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-01T15:12:00+00:00"
-        },
-        {
-            "titulo": "MP destina R$ 24,6 milhões a terras indígenas e unidades de conservação",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-destina-r-24-6-milhoes-a-terras-indigenas-e-unidades-de-conservacao",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-01T14:34:03+00:00"
-        },
-        {
-            "titulo": "Lei homenageia legado dos poloneses no Brasil",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-homenageia-legado-dos-poloneses-no-brasil",
-            "fonte": "Agência Senado",
-            "categoria": "sucessoes",
-            "data": "2026-12-01T13:40:38+00:00"
         }
     ]
 }
