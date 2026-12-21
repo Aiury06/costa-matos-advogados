@@ -1,6 +1,20 @@
 {
-    "atualizado_em": "2026-12-21T05:53:26.243403+00:00",
+    "atualizado_em": "2026-12-21T15:46:10.291864+00:00",
     "noticias": [
+        {
+            "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-21T15:16:47+00:00"
+        },
+        {
+            "titulo": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+            "link": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
+            "fonte": "Agência Câmara",
+            "categoria": "empresarial",
+            "data": "2026-12-21T13:32:00+00:00"
+        },
         {
             "titulo": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
@@ -686,20 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-02T15:06:07+00:00"
-        },
-        {
-            "titulo": "Biometria de mãe e bebê em maternidades vai à Câmara",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/biometria-de-mae-e-bebe-em-maternidades-vai-a-camara",
-            "fonte": "Agência Senado",
-            "categoria": "extrajudicial",
-            "data": "2026-12-02T14:42:46+00:00"
-        },
-        {
-            "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-02T14:03:52+00:00"
         }
     ]
 }
