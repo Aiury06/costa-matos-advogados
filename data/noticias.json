@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-22T14:20:02.973365+00:00",
+    "atualizado_em": "2026-12-22T23:18:14.940304+00:00",
     "noticias": [
+        {
+            "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-22T15:32:28+00:00"
+        },
+        {
+            "titulo": "Izalci cobra transparência sobre medidas para recuperar BRB",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-22T15:25:02+00:00"
+        },
+        {
+            "titulo": "Áudio: Nova lei altera tributação de passagens aéreas e de projetos culturais",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-22T14:18:49+00:00"
+        },
         {
             "titulo": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026",
@@ -679,27 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "tributario",
             "data": "2026-12-04T15:31:29+00:00"
-        },
-        {
-            "titulo": "PEC proíbe que agressor de mulher assuma cargo público",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pec-proibe-que-agressor-de-mulher-assuma-cargo-publico",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-04T12:49:52+00:00"
-        },
-        {
-            "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-            "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-03T20:06:00+00:00"
-        },
-        {
-            "titulo": "CMO aprova 16 relatórios setoriais do Orçamento de 2027",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027",
-            "fonte": "Agência Senado",
-            "categoria": "previdenciario",
-            "data": "2026-12-03T19:32:31+00:00"
         }
     ]
 }
