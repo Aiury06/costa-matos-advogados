@@ -1,6 +1,34 @@
 {
-    "atualizado_em": "2026-12-21T15:46:10.291864+00:00",
+    "atualizado_em": "2026-12-22T00:48:10.571982+00:00",
     "noticias": [
+        {
+            "titulo": "Carne brasileira: Davi envia ao governo pedido de resposta a restrições da UE",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-21T22:59:47+00:00"
+        },
+        {
+            "titulo": "Função pedagógica em secretaria de Educação poderá contar como magistério",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-21T21:38:36+00:00"
+        },
+        {
+            "titulo": "Medida provisória autoriza empréstimo de R$ 3 bilhões para socorrer BRB",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/medida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-21T21:04:16+00:00"
+        },
+        {
+            "titulo": "Confúcio lamenta morte de Eliseu Alves, um dos fundadores da Embrapa",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confucio-lamenta-morte-de-eliseu-alves-um-dos-fundadores-da-embrapa",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-21T20:34:04+00:00"
+        },
         {
             "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
@@ -672,34 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-03T18:47:28+00:00"
-        },
-        {
-            "titulo": "Promulgada Emenda da Segurança Pública e Lula cria ministério para a área",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area",
-            "fonte": "Agência Senado",
-            "categoria": "previdenciario",
-            "data": "2026-12-03T16:14:39+00:00"
-        },
-        {
-            "titulo": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
-            "link": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-02T23:07:00+00:00"
-        },
-        {
-            "titulo": "Relator propõe reduzir maioridade penal de 18 para 16 anos para todos os crimes; votação será no dia 8",
-            "link": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-12-02T21:59:00+00:00"
-        },
-        {
-            "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-02T15:06:07+00:00"
         }
     ]
 }
