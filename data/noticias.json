@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-23T06:14:58.930085+00:00",
+    "atualizado_em": "2026-12-23T14:04:32.028764+00:00",
     "noticias": [
+        {
+            "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+            "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-23T13:55:00+00:00"
+        },
+        {
+            "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-23T13:20:21+00:00"
+        },
+        {
+            "titulo": "Áudio: Criação do Dia Nacional da Previdência Complementar vai à sanção",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-23T12:36:02+00:00"
+        },
         {
             "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
@@ -679,27 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-04T19:50:54+00:00"
-        },
-        {
-            "titulo": "Vídeo: Senado Aprova: Estatuto do Aprendiz",
-            "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-estatuto-do-aprendiz",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-04T19:22:52+00:00"
-        },
-        {
-            "titulo": "País volta a ter Ministério da Segurança Pública",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-04T18:42:08+00:00"
-        },
-        {
-            "titulo": "Áudio: Lei amplia número de servidores com direito a adicional de fronteira",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
-            "fonte": "Agência Senado",
-            "categoria": "tributario",
-            "data": "2026-12-04T15:31:29+00:00"
         }
     ]
 }
