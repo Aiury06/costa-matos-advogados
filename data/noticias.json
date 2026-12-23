@@ -1,6 +1,48 @@
 {
-    "atualizado_em": "2026-12-23T14:04:32.028764+00:00",
+    "atualizado_em": "2026-12-23T23:13:16.570772+00:00",
     "noticias": [
+        {
+            "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-23T19:30:01+00:00"
+        },
+        {
+            "titulo": "TRT do Paraná receberá R$ 3,9 milhões para aquisição de terreno",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terreno",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-23T19:02:50+00:00"
+        },
+        {
+            "titulo": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
+            "fonte": "Agência Senado",
+            "categoria": "imobiliario",
+            "data": "2026-12-23T18:58:27+00:00"
+        },
+        {
+            "titulo": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+            "link": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-23T18:31:00+00:00"
+        },
+        {
+            "titulo": "Áudio: Igualdade salarial no esporte é tema de projeto no Senado",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-23T15:32:04+00:00"
+        },
+        {
+            "titulo": "Áudio: Projeto aumenta pena para crimes cometidos com uso de máscara",
+            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-pena-para-crimes-cometidos-com-uso-de-mascara",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-23T15:17:03+00:00"
+        },
         {
             "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
             "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
@@ -658,48 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-07T19:49:46+00:00"
-        },
-        {
-            "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-07T19:34:59+00:00"
-        },
-        {
-            "titulo": "Política de preços para livros está na pauta do Plenário desta quarta-feira",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/politica-de-precos-para-livros-esta-na-pauta-do-plenario-desta-quarta-feira",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-07T18:56:03+00:00"
-        },
-        {
-            "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
-            "fonte": "Agência Senado",
-            "categoria": "imobiliario",
-            "data": "2026-12-04T20:46:15+00:00"
-        },
-        {
-            "titulo": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
-            "fonte": "Agência Senado",
-            "categoria": "tributario",
-            "data": "2026-12-04T20:05:20+00:00"
-        },
-        {
-            "titulo": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-04T19:59:59+00:00"
-        },
-        {
-            "titulo": "Áudio: Senado fará sessão especial pelo Dia dos Direitos Humanos nesta segunda",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-fara-sessao-especial-pelo-dia-dos-direitos-humanos-nesta-segunda",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-04T19:50:54+00:00"
         }
     ]
 }
