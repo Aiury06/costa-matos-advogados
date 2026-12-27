@@ -1,6 +1,13 @@
 {
-    "atualizado_em": "2026-12-27T13:37:00.461636+00:00",
+    "atualizado_em": "2026-12-27T22:31:58.244938+00:00",
     "noticias": [
+        {
+            "titulo": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-27T15:30:00+00:00"
+        },
         {
             "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
@@ -693,13 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "empresarial",
             "data": "2026-12-07T20:11:11+00:00"
-        },
-        {
-            "titulo": "Pessoas com doença de Huntington lutam por tratamento e acesso a remédios",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/pessoas-com-doenca-de-huntington-lutam-por-tratamento-e-acesso-a-remedios",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-07T19:49:46+00:00"
         }
     ]
 }
