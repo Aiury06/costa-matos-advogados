@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-28T06:56:02.907875+00:00",
+    "atualizado_em": "2026-12-28T22:41:42.390982+00:00",
     "noticias": [
+        {
+            "titulo": "Vale-cultura já pode ser usado em eventos esportivos",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-28T17:32:22+00:00"
+        },
+        {
+            "titulo": "Salário mínimo será de R$ 1.743 em 2027",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-28T16:52:31+00:00"
+        },
+        {
+            "titulo": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-28T13:04:12+00:00"
+        },
         {
             "titulo": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
@@ -679,27 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "previdenciario",
             "data": "2026-12-07T20:38:01+00:00"
-        },
-        {
-            "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
-            "fonte": "Agência Senado",
-            "categoria": "tributario",
-            "data": "2026-12-07T20:36:40+00:00"
-        },
-        {
-            "titulo": "Áudio: Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
-            "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-07T20:28:31+00:00"
-        },
-        {
-            "titulo": "Saúde mental de profissionais da comunicação abre pauta do CCS em 2027",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/saude-mental-de-profissionais-da-comunicacao-abre-pauta-do-ccs-em-2027",
-            "fonte": "Agência Senado",
-            "categoria": "empresarial",
-            "data": "2026-12-07T20:11:11+00:00"
         }
     ]
 }
