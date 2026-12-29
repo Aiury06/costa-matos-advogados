@@ -1,6 +1,27 @@
 {
-    "atualizado_em": "2026-12-29T07:23:30.168575+00:00",
+    "atualizado_em": "2026-12-29T20:08:42.052299+00:00",
     "noticias": [
+        {
+            "titulo": "Lei garante fala da defesa no julgamento de habeas corpus",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+            "fonte": "Agência Senado",
+            "categoria": "criminal",
+            "data": "2026-12-29T18:15:14+00:00"
+        },
+        {
+            "titulo": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
+            "fonte": "Agência Senado",
+            "categoria": "sucessoes",
+            "data": "2026-12-29T18:08:02+00:00"
+        },
+        {
+            "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+            "fonte": "Agência Senado",
+            "categoria": "previdenciario",
+            "data": "2026-12-29T17:12:42+00:00"
+        },
         {
             "titulo": "Vale-cultura já pode ser usado em eventos esportivos",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
@@ -679,27 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "previdenciario",
             "data": "2026-12-08T18:36:06+00:00"
-        },
-        {
-            "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-            "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-08T10:40:00+00:00"
-        },
-        {
-            "titulo": "Comissão especial pode votar nesta terça-feira parecer sobre redução da maioridade penal",
-            "link": "https://www.camara.leg.br/noticias/1326382-comissao-especial-pode-votar-nesta-terca-feira-parecer-sobre-reducao-da-maioridade-penal",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-12-08T10:24:00+00:00"
-        },
-        {
-            "titulo": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/violencia-contra-mulheres-e-cotas-foram-destaques-de-debate-sobre-direitos-humanos",
-            "fonte": "Agência Senado",
-            "categoria": "previdenciario",
-            "data": "2026-12-07T20:38:01+00:00"
         }
     ]
 }
