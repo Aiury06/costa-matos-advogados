@@ -1,6 +1,41 @@
 {
-    "atualizado_em": "2026-12-30T06:48:22.587197+00:00",
+    "atualizado_em": "2026-12-30T19:43:13.297575+00:00",
     "noticias": [
+        {
+            "titulo": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-30T19:20:20+00:00"
+        },
+        {
+            "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+            "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-30T18:18:00+00:00"
+        },
+        {
+            "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+            "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+            "fonte": "Agência Câmara",
+            "categoria": "tributario",
+            "data": "2026-12-30T16:52:00+00:00"
+        },
+        {
+            "titulo": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+            "fonte": "Agência Senado",
+            "categoria": "tributario",
+            "data": "2026-12-30T14:16:06+00:00"
+        },
+        {
+            "titulo": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+            "fonte": "Agência Senado",
+            "categoria": "empresarial",
+            "data": "2026-12-30T12:06:55+00:00"
+        },
         {
             "titulo": "Lei garante fala da defesa no julgamento de habeas corpus",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
@@ -665,41 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "criminal",
             "data": "2026-12-08T22:42:06+00:00"
-        },
-        {
-            "titulo": "Dra. Eudócia cobra fiscalização de mudanças em cargos públicos de Alagoas",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/dra-eudocia-cobra-fiscalizacao-de-mudancas-em-cargos-publicos-de-alagoas",
-            "fonte": "Agência Senado",
-            "categoria": "previdenciario",
-            "data": "2026-12-08T22:37:33+00:00"
-        },
-        {
-            "titulo": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
-            "fonte": "Agência Senado",
-            "categoria": "familia",
-            "data": "2026-12-08T22:26:36+00:00"
-        },
-        {
-            "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
-            "link": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-08T21:33:00+00:00"
-        },
-        {
-            "titulo": "Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
-            "link": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
-            "fonte": "Agência Câmara",
-            "categoria": "tributario",
-            "data": "2026-12-08T20:18:00+00:00"
-        },
-        {
-            "titulo": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/apos-40-anos-no-congresso-paim-e-elogiado-por-firmeza-cortesia-e-boa-politica",
-            "fonte": "Agência Senado",
-            "categoria": "previdenciario",
-            "data": "2026-12-08T18:36:06+00:00"
         }
     ]
 }
