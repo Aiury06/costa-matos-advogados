@@ -1,19 +1,26 @@
 {
-    "atualizado_em": "2026-12-30T19:43:13.297575+00:00",
+    "atualizado_em": "2026-12-31T06:48:19.144737+00:00",
     "noticias": [
+        {
+            "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+            "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+            "fonte": "Agência Câmara",
+            "categoria": "criminal",
+            "data": "2026-12-30T21:18:00+00:00"
+        },
+        {
+            "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
+            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+            "fonte": "Agência Senado",
+            "categoria": "familia",
+            "data": "2026-12-30T20:08:20+00:00"
+        },
         {
             "titulo": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
             "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
             "fonte": "Agência Senado",
             "categoria": "empresarial",
             "data": "2026-12-30T19:20:20+00:00"
-        },
-        {
-            "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
-            "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
-            "fonte": "Agência Câmara",
-            "categoria": "criminal",
-            "data": "2026-12-30T18:18:00+00:00"
         },
         {
             "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
@@ -693,13 +700,6 @@
             "fonte": "Agência Senado",
             "categoria": "familia",
             "data": "2026-12-08T23:03:45+00:00"
-        },
-        {
-            "titulo": "Policiais penais e especialistas divergem sobre terceirização em presídios",
-            "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/policiais-penais-e-especialistas-divergem-sobre-terceirizacao-em-presidios",
-            "fonte": "Agência Senado",
-            "categoria": "criminal",
-            "data": "2026-12-08T22:42:06+00:00"
         }
     ]
 }
